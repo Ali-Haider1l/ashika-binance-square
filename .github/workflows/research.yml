@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - "scripts/research.mjs"
+      - "scripts/post-policy.mjs"
+      - "tests/**"
       - ".github/workflows/research.yml"
 
 permissions:

@@ -1,0 +1,56 @@
+name: Binance Square Auto Publisher
+
+on:
+  schedule:
+    - cron: "0 9,15,21 * * *"
+      timezone: "Asia/Dhaka"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: binance-square-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
+      MAX_POSTS_PER_DAY: "3"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Get official Binance Square publishing skill
+        run: |
+          git clone --depth 1 https://github.com/binance/binance-skills-hub.git .binance-skills
+
+      - name: Publish one verified queue item
+        run: npm run publish
+
+      - name: Commit published queue state
+        run: |
+          if [[ -n "$(git status --porcelain queue/pending queue/published)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add queue/pending queue/published
+            git commit -m "Record Binance Square publication"
+            git push
+          else
+            echo "No queue state changed."
+          fi

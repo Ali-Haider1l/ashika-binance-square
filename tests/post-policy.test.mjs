@@ -5,6 +5,7 @@ import { containsPublicLink, assertNoPublicLinks } from "../scripts/post-policy.
 test("detects direct URLs and www links in public post copy", () => {
   assert.equal(containsPublicLink("Read https://example.com/story"), true);
   assert.equal(containsPublicLink("Visit www.example.com"), true);
+  assert.equal(containsPublicLink("Source: example.com"), true);
 });
 
 test("detects markdown links in public post copy", () => {

@@ -11,11 +11,11 @@ export const FEEDS = [
 ];
 
 export const TOPIC_RULES = [
-  ["bitcoin", /bitcoin|\\bbtc\\b|lightning network/i],
-  ["ethereum", /ethereum|\\beth\\b|ether|layer[- ]?2|rollup/i],
+  ["bitcoin", /bitcoin|\bbtc\b|lightning network/i],
+  ["ethereum", /ethereum|\beth\b|ether|layer[- ]?2|rollup/i],
   ["defi", /defi|decentralized finance|uniswap|aave|lending protocol|liquidity pool/i],
   ["stablecoins", /stablecoin|usdt|usdc|dai|digital dollar/i],
-  ["altcoins", /altcoin|solana|\\bsol\\b|xrp|ripple|bnb|dogecoin|\\bdoge\\b|cardano|\\bada\\b|avalanche|\\bavax\\b|pepe|memecoin/i],
+  ["altcoins", /altcoin|solana|\bsol\b|xrp|ripple|bnb|dogecoin|\bdoge\b|cardano|\bada\b|avalanche|\bavax\b|pepe|memecoin/i],
   ["exchanges", /binance|coinbase|kraken|bybit|exchange|trading platform/i],
   ["regulation", /regulat|sec |cftc|court|lawsuit|legislation|compliance|approval/i],
   ["security", /hack|exploit|security|scam|phishing|breach|stolen|vulnerab/i],

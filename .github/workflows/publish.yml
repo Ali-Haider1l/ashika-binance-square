@@ -1,6 +1,7 @@
 name: Binance Square Auto Publisher
 
-# Public-repository runner verification; publisher remains queue-gated.
+# Queue-gated publisher. Uses GitHub's archive + Contents API instead of git checkout,
+# avoiding the repository's SHA-256 object-format incompatibility with git clients.
 on:
   push:
     branches: [main]
@@ -21,15 +22,20 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     env:
       BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
       MAX_POSTS_PER_DAY: "3"
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      - name: Download repository snapshot (SHA-256 compatible)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsSL -H "Accept: application/vnd.github+json" -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/tarball/${GITHUB_SHA}" -o /tmp/repository.tar.gz
+          tar -xzf /tmp/repository.tar.gz --strip-components=1 -C "$GITHUB_WORKSPACE"
+          test -f package.json
+          test -f scripts/publish.mjs
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -48,14 +54,60 @@ jobs:
       - name: Publish one verified queue item
         run: npm run publish
 
-      - name: Commit published queue state
-        run: |
-          if [[ -n "$(git status --porcelain queue/pending queue/published)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add queue/pending queue/published
-            git commit -m "Record Binance Square publication"
-            git push
-          else
-            echo "No queue state changed."
-          fi
+      - name: Sync queue state through GitHub Contents API
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const path = require('path');
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const branch = context.ref.replace('refs/heads/', '');
+            const root = process.env.GITHUB_WORKSPACE;
+
+            async function listDir(dir) {
+              try {
+                const r = await github.rest.repos.getContent({ owner, repo, path: dir, ref: branch });
+                return Array.isArray(r.data) ? r.data : [];
+              } catch (e) {
+                if (e.status === 404) return [];
+                throw e;
+              }
+            }
+
+            const pendingRemote = await listDir('queue/pending');
+            for (const file of pendingRemote.filter(x => x.type === 'file' && x.name.endsWith('.json'))) {
+              if (!fs.existsSync(path.join(root, 'queue/pending', file.name))) {
+                await github.rest.repos.deleteFile({
+                  owner, repo, path: file.path, sha: file.sha, branch,
+                  message: `Remove processed queue item: ${file.name}`
+                });
+                core.info(`Removed processed queue item ${file.name}`);
+              }
+            }
+
+            const publishedRoot = path.join(root, 'queue/published');
+            function walk(dir) {
+              if (!fs.existsSync(dir)) return [];
+              return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+                const full = path.join(dir, entry.name);
+                return entry.isDirectory() ? walk(full) : (entry.name.endsWith('.json') ? [full] : []);
+              });
+            }
+
+            for (const fullPath of walk(publishedRoot)) {
+              const relative = path.relative(root, fullPath).split(path.sep).join('/');
+              try {
+                await github.rest.repos.getContent({ owner, repo, path: relative, ref: branch });
+                core.info(`Published record already exists; leaving unchanged: ${relative}`);
+              } catch (e) {
+                if (e.status !== 404) throw e;
+                const content = fs.readFileSync(fullPath, 'utf8');
+                await github.rest.repos.createOrUpdateFileContents({
+                  owner, repo, path: relative, branch,
+                  message: `Record successful Binance Square publication: ${path.basename(fullPath)}`,
+                  content: Buffer.from(content, 'utf8').toString('base64')
+                });
+                core.info(`Saved publication record: ${relative}`);
+              }
+            }

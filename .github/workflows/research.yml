@@ -42,6 +42,9 @@ jobs:
       - name: Create human-review draft starters
         run: node scripts/drafts.mjs
 
+      - name: Run draft safety tests
+        run: node --test tests/*.test.mjs
+
       - name: Save research report and draft starters
         uses: actions/github-script@v7
         with:

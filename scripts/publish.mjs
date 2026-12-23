@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
-import { assertNoPublicLinks } from "./post-policy.mjs";
+import { sanitizePost } from "./post-policy.mjs";
 
 const root = process.cwd();
 const pendingDir = path.join(root, "queue", "pending");
@@ -66,12 +66,11 @@ if (!Array.isArray(item.sources) || item.sources.length < 1 || item.sources.some
   fail(`${filename}: include at least one valid http(s) source URL. Nothing was published.`);
 }
 requiredString(item.factCheckNotes, "factCheckNotes");
+item = sanitizePost(item);
 const text = requiredString(item.text, "text");
-try {
-  assertNoPublicLinks(item, filename);
-} catch (error) {
-  fail(error.message);
-}
+if (item.type === "article") requiredString(item.title, "title");
+if (!text.trim()) fail(`${filename}: post text is empty after removing links. Nothing was published.`);
+if (item.type === "article" && !item.title.trim()) fail(`${filename}: article title is empty after removing links. Nothing was published.`);
 
 const scripts = path.join(skillRoot, "scripts");
 let script;

@@ -20,6 +20,8 @@ Research reports are saved under `research/daily/YYYY-MM-DD.md` and `.json`. The
 - Only queue content after checking every factual claim against reliable sources.
 - Every queue item must include `verified: true`, a non-empty `sources` list, a short `factCheckNotes` field and original post text.
 - The publisher does not independently fact-check or generate claims.
+- Public post text and titles are blocked if they contain URLs, domains, www links or Markdown links. Keep audit/source URLs only in the queue item sources metadata; those URLs are not sent as post copy.
+- The requested 50-post/day goal is documented as a future planning target only. The live hard cap remains 3/day; see `docs/50-post-daily-plan.md`.
 - Research draft starters are not publish-ready and are not eligible for automatic publishing.
 - It processes one item per scheduled run and enforces a daily cap (currently 3).
 - Published items are moved to `queue/published/YYYY-MM-DD/` to prevent reposting.

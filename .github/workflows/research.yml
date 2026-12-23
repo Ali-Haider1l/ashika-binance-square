@@ -39,18 +39,24 @@ jobs:
       - name: Collect crypto research leads
         run: node scripts/research.mjs
 
-      - name: Save research report
+      - name: Create human-review draft starters
+        run: node scripts/drafts.mjs
+
+      - name: Save research report and draft starters
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require('fs');
             const path = require('path');
             const root = process.env.GITHUB_WORKSPACE;
-            const dir = path.join(root, 'research', 'daily');
-            const files = ['.json', '.md'].map(ext => {
-              const names = fs.readdirSync(dir).filter(name => name.endsWith(ext)).sort();
-              return names.length ? path.join(dir, names[names.length - 1]) : null;
-            }).filter(Boolean);
+            const files = [];
+            for (const dirName of ['research/daily', 'research/drafts']) {
+              const dir = path.join(root, dirName);
+              if (!fs.existsSync(dir)) continue;
+              for (const name of fs.readdirSync(dir).sort()) {
+                if (/^\\d{4}-\\d{2}-\\d{2}\\.(json|md)$/.test(name)) files.push(path.join(dir, name));
+              }
+            }
             const branch = context.ref.replace('refs/heads/', '');
             for (const file of files) {
               const relative = path.relative(root, file).split(path.sep).join('/');

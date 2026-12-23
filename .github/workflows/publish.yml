@@ -54,7 +54,7 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/binance/binance-skills-hub.git .binance-skills
 
-      - name: Publish one verified queue item
+      - name: Verify publisher source and create one attributed post if queue is empty
         run: node scripts/auto-queue.mjs
 
       - name: Run automation safety tests

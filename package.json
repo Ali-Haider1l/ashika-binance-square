@@ -6,7 +6,8 @@
   "description": "Research-first verified-queue publisher for Binance Square",
   "scripts": {
     "publish": "node scripts/publish.mjs",
-    "research": "node scripts/research.mjs"
+    "research": "node scripts/research.mjs",
+    "drafts": "node scripts/drafts.mjs"
   },
   "engines": {
     "node": ">=20"

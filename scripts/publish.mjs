@@ -75,10 +75,18 @@ switch (item.type) {
     script = path.join(scripts, "post-text.mjs");
     args = ["--text", text];
     break;
-  case "article":
-    script = path.join(scripts, "post-text.mjs");
-    args = ["--title", requiredString(item.title, "title"), "--text", text];
+  case "article": {
+    const title = requiredString(item.title, "title");
+    if (item.cover) {
+      const cover = repoPath(item.cover, "cover");
+      script = path.join(scripts, "post-image.mjs");
+      args = ["--title", title, "--cover", cover, "--text", text];
+    } else {
+      script = path.join(scripts, "post-text.mjs");
+      args = ["--title", title, "--text", text];
+    }
     break;
+  }
   case "image": {
     if (!Array.isArray(item.images) || item.images.length < 1 || item.images.length > 4) fail("Image posts require 1 to 4 image paths.");
     const images = item.images.map((p, i) => repoPath(p, `images[${i}]`));

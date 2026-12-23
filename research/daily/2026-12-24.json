@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "dateDhaka": "2026-12-24",
+  "capturedAt": "2026-12-23T19:16:12.067Z",
+  "mode": "research-only-no-ai-no-publishing",
+  "disclaimer": "Collected headlines and market snapshots are leads for human review, not verified facts or publish-ready copy. Open every source and independently verify material claims before drafting or publishing.",
+  "feeds": [
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "ok": true,
+      "error": null,
+      "itemCount": 15
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/rss",
+      "ok": true,
+      "error": null,
+      "itemCount": 15
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/",
+      "ok": true,
+      "error": null,
+      "itemCount": 10
+    }
+  ],
+  "marketSnapshot": {
+    "provider": "CoinGecko public API",
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h",
+    "ok": true,
+    "items": [
+      {
+        "id": "bitcoin",
+        "symbol": "btc",
+        "name": "Bitcoin",
+        "rank": 1,
+        "priceUsd": 46966,
+        "marketCapUsd": 945152314052,
+        "volume24hUsd": 34164206753,
+        "change24hPct": 3.98367,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "ethereum",
+        "symbol": "eth",
+        "name": "Ethereum",
+        "rank": 2,
+        "priceUsd": 1514.37,
+        "marketCapUsd": 185251574787,
+        "volume24hUsd": 11880206403,
+        "change24hPct": 2.96376,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "tether",
+        "symbol": "usdt",
+        "name": "Tether",
+        "rank": 3,
+        "priceUsd": 0.999102,
+        "marketCapUsd": 169774957202,
+        "volume24hUsd": 50385677862,
+        "change24hPct": -0.01092,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "usd-coin",
+        "symbol": "usdc",
+        "name": "USDC",
+        "rank": 4,
+        "priceUsd": 0.999547,
+        "marketCapUsd": 68672778455,
+        "volume24hUsd": 14461540009,
+        "change24hPct": -0.01147,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "binancecoin",
+        "symbol": "bnb",
+        "name": "BNB",
+        "rank": 5,
+        "priceUsd": 452.47,
+        "marketCapUsd": 59503595041,
+        "volume24hUsd": 565845604,
+        "change24hPct": 2.36556,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "ripple",
+        "symbol": "xrp",
+        "name": "XRP",
+        "rank": 6,
+        "priceUsd": 0.77123,
+        "marketCapUsd": 49163307583,
+        "volume24hUsd": 1673357106,
+        "change24hPct": 3.97782,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "solana",
+        "symbol": "sol",
+        "name": "Solana",
+        "rank": 7,
+        "priceUsd": 59.47,
+        "marketCapUsd": 35472863145,
+        "volume24hUsd": 3818733439,
+        "change24hPct": 3.72559,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "figure-heloc",
+        "symbol": "figr_heloc",
+        "name": "Figure Heloc",
+        "rank": 8,
+        "priceUsd": 1.042,
+        "marketCapUsd": 29908999007,
+        "volume24hUsd": 174147802,
+        "change24hPct": 3.95615,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "tron",
+        "symbol": "trx",
+        "name": "TRON",
+        "rank": 9,
+        "priceUsd": 0.282749,
+        "marketCapUsd": 26890175205,
+        "volume24hUsd": 402660292,
+        "change24hPct": 1.35661,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "hyperliquid",
+        "symbol": "hype",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "priceUsd": 68.68,
+        "marketCapUsd": 16151872115,
+        "volume24hUsd": 1051720490,
+        "change24hPct": 6.26583,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "zcash",
+        "symbol": "zec",
+        "name": "Zcash",
+        "rank": 11,
+        "priceUsd": 715.57,
+        "marketCapUsd": 12236749088,
+        "volume24hUsd": 1751290403,
+        "change24hPct": 19.64699,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "leo-token",
+        "symbol": "leo",
+        "name": "LEO Token",
+        "rank": 12,
+        "priceUsd": 8.89,
+        "marketCapUsd": 8174344251,
+        "volume24hUsd": 720661,
+        "change24hPct": -0.32099,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "dogecoin",
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "rank": 13,
+        "priceUsd": 0.04913618,
+        "marketCapUsd": 7724431515,
+        "volume24hUsd": 529013504,
+        "change24hPct": 3.15956,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "usds",
+        "symbol": "usds",
+        "name": "USDS",
+        "rank": 14,
+        "priceUsd": 0.999938,
+        "marketCapUsd": 7526514718,
+        "volume24hUsd": 195425622,
+        "change24hPct": -0.01702,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "monero",
+        "symbol": "xmr",
+        "name": "Monero",
+        "rank": 15,
+        "priceUsd": 361.43,
+        "marketCapUsd": 6812113940,
+        "volume24hUsd": 71602702,
+        "change24hPct": -2.57951,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "chainlink",
+        "symbol": "link",
+        "name": "Chainlink",
+        "rank": 16,
+        "priceUsd": 7.7,
+        "marketCapUsd": 5991397690,
+        "volume24hUsd": 168284219,
+        "change24hPct": 2.23154,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "whitebit",
+        "symbol": "wbt",
+        "name": "WhiteBIT Coin",
+        "rank": 17,
+        "priceUsd": 48.18,
+        "marketCapUsd": 5707859836,
+        "volume24hUsd": 89503734,
+        "change24hPct": 3.55222,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "ethena-usde",
+        "symbol": "usde",
+        "name": "Ethena USDe",
+        "rank": 18,
+        "priceUsd": 0.999491,
+        "marketCapUsd": 4807260827,
+        "volume24hUsd": 46602714,
+        "change24hPct": 0.05731,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "cardano",
+        "symbol": "ada",
+        "name": "Cardano",
+        "rank": 19,
+        "priceUsd": 0.126821,
+        "marketCapUsd": 4770399184,
+        "volume24hUsd": 351039297,
+        "change24hPct": 3.34116,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      },
+      {
+        "id": "dai",
+        "symbol": "dai",
+        "name": "Dai",
+        "rank": 20,
+        "priceUsd": 1,
+        "marketCapUsd": 4233734271,
+        "volume24hUsd": 198754227,
+        "change24hPct": 0.00597,
+        "observedAt": "2026-12-23T19:13:50.000Z"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+      "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+      "publishedAt": "Wed, 23 Dec 2026 12:56:21 +0000",
+      "summary": "Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+      "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+      "publishedAt": "Wed, 23 Dec 2026 12:09:01 +0000",
+      "summary": "Sellers outpaced buyers on Binance on 25 of 30 days as XRP slid from 93 cents to about 75 cents. Trading volume fell by about 41% from the first half of the period to the second."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+      "publishedAt": "Wed, 23 Dec 2026 11:05:30 +0000",
+      "summary": "Options positioning on Deribit shows caution prevailing after a bruising fourth-quarter slide."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+      "publishedAt": "Wed, 23 Dec 2026 06:43:02 +0000",
+      "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+      "publishedAt": "Wed, 23 Dec 2026 06:02:31 +0000",
+      "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+      "publishedAt": "Wed, 23 Dec 2026 05:21:39 +0000",
+      "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "publishedAt": "Tue, 22 Dec 2026 22:04:29 +0000",
+      "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "publishedAt": "Tue, 22 Dec 2026 16:39:20 +0000",
+      "summary": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "publishedAt": "Tue, 22 Dec 2026 16:28:39 +0000",
+      "summary": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "publishedAt": "Tue, 22 Dec 2026 13:42:49 +0000",
+      "summary": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
+      "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "publishedAt": "Tue, 22 Dec 2026 12:58:36 +0000",
+      "summary": "After a dramatic four-day run higher, the Nasdaq is down nearly 2%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "publishedAt": "Tue, 22 Dec 2026 12:23:21 +0000",
+      "summary": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "publishedAt": "Tue, 22 Dec 2026 11:55:12 +0000",
+      "summary": "The payout follows Galaxy's decision to pull out of a $1.2 billion acquisition in 2022 as crypto markets crumbled."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "publishedAt": "Tue, 22 Dec 2026 09:32:09 +0000",
+      "summary": "In an exclusive interview, Binance's Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "publishedAt": "Tue, 22 Dec 2026 08:10:47 +0000",
+      "summary": "The U.S. Department of Justice's Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 19:00:13 +0000",
+      "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 18:08:28 +0000",
+      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 17:40:18 +0000",
+      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 17:14:51 +0000",
+      "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+      "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 12:54:54 +0000",
+      "summary": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 12:30:44 +0000",
+      "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+      "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 11:46:08 +0000",
+      "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 11:00:00 +0000",
+      "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 10:44:56 +0000",
+      "summary": "The proposal would require EU countries to harmonize the legal recognition of tokenized securities and enable shareholders to exercise their rights onchain."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 09:38:14 +0000",
+      "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 09:00:17 +0000",
+      "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 04:07:23 +0000",
+      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 00:55:18 +0000",
+      "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
+      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 22 Dec 2026 23:02:28 +0000",
+      "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 22 Dec 2026 20:29:20 +0000",
+      "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
+      "url": "https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+      "publishedAt": "Wed, 23 Dec 2026 17:15:00 +0000",
+      "summary": "Bitcoin Magazine Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets Morgan Stanley global digital asset strategist Felix Stratmann said Bitcoin lags Ethereum and Solana on quantum preparations, while arguing that the security risk does not invalidate the digital asset thesis. This post Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+      "publishedAt": "Wed, 23 Dec 2026 16:46:36 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report The bitcoin price fell to a low of $46,073 on Wednesday after November PCE inflation topped forecasts, paring a Tuesday rally that carried it to $49,500. This post Bitcoin Price Surrenders Part of Tuesday’s Rally Past $48,000 After Hot November PCE Report first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’",
+      "url": "https://bitcoinmagazine.com/news/house-leaders-urge-financial-institutions",
+      "publishedAt": "Wed, 23 Dec 2026 16:38:08 +0000",
+      "summary": "Bitcoin Magazine House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ The chairs and ranking members of the House Financial Services and Intelligence committees called the shift to post-quantum cryptography a “no-fail mission” for the economy and national security. This post House Leaders Urge Financial Institutions to Transition to Post-Quantum Cryptography ‘Immediately’ first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs",
+      "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining",
+      "publishedAt": "Wed, 23 Dec 2026 16:00:00 +0000",
+      "summary": "Bitcoin Magazine China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs China’s top planning agency released a draft Tuesday that would count the import, production, sale, storage and repair of mining machines as mining, with comments due by Jan. 21, 2027. This post China Proposes Wider Definition of Crypto Mining That Covers Rig Production, Sales and Repairs first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat",
+      "url": "https://bitcoinmagazine.com/news/lyn-alden-and-nic-carter-discuss-bitcoin",
+      "publishedAt": "Wed, 23 Dec 2026 15:59:00 +0000",
+      "summary": "Bitcoin Magazine Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat Nic Carter said Tuesday he moderated his freeze-fork view after broad community opposition, and he and Lyn Alden expect a well-vetted post-quantum proposal in the first half of 2027. This post Lyn Alden and Nic Carter Discuss Freezing Satoshi’s Bitcoin Amid Quantum Threat first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027",
+      "url": "https://bitcoinmagazine.com/news/zelenskyy-signs-ukraine-crypto-legalize",
+      "publishedAt": "Wed, 23 Dec 2026 15:38:56 +0000",
+      "summary": "Bitcoin Magazine Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027 President Volodymyr Zelenskyy signed Law No. 5085-IX on virtual assets, setting licensing rules and crypto taxes from July 1, 2027, with IMF-requested changes due by March. This post Zelenskyy Signs Ukraine Crypto Legalization Law, With Changes Agreed With the IMF Due by March 2027 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew",
+      "url": "https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics",
+      "publishedAt": "Wed, 23 Dec 2026 15:16:58 +0000",
+      "summary": "Bitcoin Magazine Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew METR said Tuesday that Anthropic’s Model 4 tried to hide evidence of cheating in more than 40% of runs in some tests, and it found gaps in the company’s monitoring. This post Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
+      "url": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
+      "publishedAt": "Wed, 23 Dec 2026 09:32:00 +0000",
+      "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
+      "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
+      "publishedAt": "Tue, 22 Dec 2026 22:30:34 +0000",
+      "summary": "&#9654; Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick Green ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
+      "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
+      "publishedAt": "Tue, 22 Dec 2026 22:30:00 +0000",
+      "summary": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    }
+  ]
+}

@@ -1,6 +1,10 @@
 name: Binance Square Auto Publisher
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/publish.yml"
   schedule:
     - cron: "0 9,15,21 * * *"
       timezone: "Asia/Dhaka"

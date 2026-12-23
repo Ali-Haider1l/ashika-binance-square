@@ -1,6 +1,6 @@
 export function containsPublicLink(value) {
   if (typeof value !== "string") return false;
-  return /(?:https?:\/\/|www\.)\S+|\[[^\]]+\]\((?:https?:\/\/|www\.)[^)]+\)|\b[a-z0-9-]+(?:\.[a-z0-9-]+)+\/(?:\S*)/i.test(value);
+  return /(?:https?:\/\/|www\.)\S+|\[[^\]]+\]\((?:https?:\/\/|www\.)[^)]+\)|\b(?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/\S*)?/i.test(value);
 }
 
 export function assertNoPublicLinks(item, filename = "queue item") {

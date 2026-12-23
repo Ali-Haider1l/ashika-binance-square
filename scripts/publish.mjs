@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { assertNoPublicLinks } from "./post-policy.mjs";
 
 const root = process.cwd();
 const pendingDir = path.join(root, "queue", "pending");
@@ -66,6 +67,11 @@ if (!Array.isArray(item.sources) || item.sources.length < 1 || item.sources.some
 }
 requiredString(item.factCheckNotes, "factCheckNotes");
 const text = requiredString(item.text, "text");
+try {
+  assertNoPublicLinks(item, filename);
+} catch (error) {
+  fail(error.message);
+}
 
 const scripts = path.join(skillRoot, "scripts");
 let script;

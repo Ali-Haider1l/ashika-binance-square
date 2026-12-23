@@ -21,9 +21,9 @@ Research reports are saved under `research/daily/YYYY-MM-DD.md` and `.json`. The
 - Every queue item must include `verified: true`, a non-empty `sources` list, a short `factCheckNotes` field and original post text.
 - The publisher does not independently fact-check or generate claims.
 - Public post text and titles are blocked if they contain URLs, domains, www links or Markdown links. Keep audit/source URLs only in the queue item sources metadata; those URLs are not sent as post copy.
-- The requested 50-post/day goal is documented as a future planning target only. The live hard cap remains 3/day; see `docs/50-post-daily-plan.md`.
-- Research draft starters are not publish-ready and are not eligible for automatic publishing.
-- It processes one item per scheduled run and enforces a daily cap (currently 3).
+- The live hard cap is **6 posts per Bangladesh calendar day**, at 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Asia/Dhaka. Each run publishes at most one queued item.
+- Posts are queue-gated: only individually verified and approved items in `queue/pending/` can publish. Research draft starters are not publish-ready and are never auto-queued.
+- If fewer than six approved queue items are available, fewer than six posts will publish. The system does not fabricate or repeat content to fill slots.
 - Published items are moved to `queue/published/YYYY-MM-DD/` to prevent reposting.
 - Never commit API keys, tokens, or other secrets.
 
@@ -56,7 +56,7 @@ Supported types: `text`, `article`, `image` and `video`. See `queue/pending/READ
 
 ## 3. Publisher schedule
 
-The publisher currently runs at 09:00, 15:00 and 21:00 Bangladesh time, plus manual dispatch and queue-file pushes. It publishes at most one item per run and has a daily cap of 3. Do not raise the cap to 50 until the content-quality, source-verification and rate-limit controls have been independently tested.
+Automatic runs are scheduled at 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Bangladesh time. Each run publishes at most one verified, approved queue item. The hard daily cap is six. Manual dispatch and queue-file pushes are also subject to the same six-post daily cap.
 
 ## Official publisher skill
 

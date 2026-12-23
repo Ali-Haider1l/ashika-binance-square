@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { parseFeed, extractArticleMetadata, titlesMatch } from "../scripts/auto-queue.mjs";
+import { parseFeed, extractArticleMetadata, titlesMatch, classifyTopic, FEEDS } from "../scripts/auto-queue.mjs";
 
 test("parses RSS and Atom article links", () => {
   const rss = '<rss><channel><item><title>Bitcoin market update</title><link>https://www.coindesk.com/markets/bitcoin-update/</link><description>Details from the publisher.</description></item></channel></rss>';
@@ -50,4 +50,21 @@ test("creates one source-attributed queue item only after publisher page metadat
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }
+});
+
+test("covers broad crypto topics rather than Bitcoin only", () => {
+  assert.equal(classifyTopic("Ethereum layer 2 rollup upgrade"), "ethereum");
+  assert.equal(classifyTopic("Solana and XRP altcoin market"), "altcoins");
+  assert.equal(classifyTopic("DeFi lending protocol exploit"), "defi");
+  assert.equal(classifyTopic("USDC stablecoin legislation"), "stablecoins");
+  assert.equal(classifyTopic("SEC regulation of crypto ETFs"), "regulation");
+  assert.equal(classifyTopic("NFT gaming and Web3 identity"), "web3");
+});
+
+test("uses broad multi-publisher coverage with Bitcoin Magazine as one source", () => {
+  assert.ok(FEEDS.some(feed => feed.name === "CoinDesk"));
+  assert.ok(FEEDS.some(feed => feed.name === "Cointelegraph"));
+  assert.ok(FEEDS.some(feed => feed.name === "Decrypt"));
+  assert.ok(FEEDS.some(feed => feed.name === "The Block"));
+  assert.equal(FEEDS.filter(feed => feed.name === "Bitcoin Magazine").length, 1);
 });

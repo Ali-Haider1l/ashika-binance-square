@@ -6,6 +6,7 @@ test("detects direct URLs and www links in public post copy", () => {
   assert.equal(containsPublicLink("Read https://example.com/story"), true);
   assert.equal(containsPublicLink("Visit www.example.com"), true);
   assert.equal(containsPublicLink("Source: example.com"), true);
+  assert.equal(containsPublicLink("Source: EXAMPLE.COM"), true);
 });
 
 test("detects markdown links in public post copy", () => {

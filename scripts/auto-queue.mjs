@@ -106,7 +106,7 @@ export async function createOneQueueItem({ root = process.cwd(), fetchImpl = fet
         const page = await fetchImpl(candidate.url, { headers: { "user-agent": "Mozilla/5.0 (compatible; AshikaSquareSourceVerifier/1.0)" }, redirect: "follow", signal: AbortSignal.timeout(12000) });
         if (!page.ok || !allowedHost(page.url || candidate.url, feed.domains)) continue;
         const article = extractArticleMetadata(await page.text(), candidate.url, candidate.title);
-        if (!article.description || article.description.length < 60 || !titlesMatch(candidate.title, article.title)) continue;
+        if (!allowedHost(article.url, feed.domains) || !article.description || article.description.length < 60 || !titlesMatch(candidate.title, article.title)) continue;
         const description = article.description.slice(0, 520).replace(/https?:\/\/\S+/gi, "").trim();
         if (description.length < 50) continue;
         const date = dhakaDate();

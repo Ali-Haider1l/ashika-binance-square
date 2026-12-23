@@ -64,3 +64,9 @@ This project uses the publishing scripts from Binance's official skills reposito
 https://github.com/binance/binance-skills-hub/tree/main/skills/binance/square-post
 
 The official Square skill publishes supplied content; it does not create a content calendar, fact-check posts, or guarantee scheduled delivery.
+
+## 5. Verify the Square OpenAPI key without publishing
+
+Open **Actions → Verify Binance Square API Key → Run workflow** and start the manual check. It uses Binance's official Square image-upload-ticket endpoint to confirm the key is accepted. It does **not** upload a file or create a post. Binance may issue a temporary upload ticket, which the test deliberately does not use or print.
+
+This checks that the configured secret authenticates against Square OpenAPI; it does not test post publishing permissions or guarantee a future post will be accepted.

@@ -11,15 +11,16 @@ It collects:
 - Top-20 market snapshots from CoinGecko's public markets API.
 - Source URLs, timestamps, provider status and duplicate-filtered story leads.
 
-Reports are saved under `research/daily/YYYY-MM-DD.md` and `.json`.
+Research reports are saved under `research/daily/YYYY-MM-DD.md` and `.json`. The workflow also creates up to three editorial draft starters under `research/drafts/YYYY-MM-DD.md` and `.json`.
 
-**Important:** this is a research collector, not an AI writer or an independent fact-checker. RSS headlines, snippets and market snapshots are leads only. Open original sources and verify every material claim, date, number and context. The research workflow never creates a pending post and never publishes anything. It never marks an item as verified.
+**Important:** this is a research collector, not an AI writer or an independent fact-checker. RSS headlines, snippets and market snapshots are leads only. Open original sources and verify every material claim, date, number and context. The workflow can create up to three **draft starters** from the market snapshot and news leads. They are explicitly marked `verified: false`, `publishable: false`, and `needs_human_review`. They remain under `research/drafts/`; they are never copied into `queue/pending/`, never auto-approved and never published. Open original sources, verify claims, and add original analysis before manually creating a queue item.
 
 ## Publishing safety model
 
 - Only queue content after checking every factual claim against reliable sources.
 - Every queue item must include `verified: true`, a non-empty `sources` list, a short `factCheckNotes` field and original post text.
 - The publisher does not independently fact-check or generate claims.
+- Research draft starters are not publish-ready and are not eligible for automatic publishing.
 - It processes one item per scheduled run and enforces a daily cap (currently 3).
 - Published items are moved to `queue/published/YYYY-MM-DD/` to prevent reposting.
 - Never commit API keys, tokens, or other secrets.

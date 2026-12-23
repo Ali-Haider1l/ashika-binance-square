@@ -1,5 +1,6 @@
 name: Binance Square Auto Publisher
 
+# Public-repository runner verification; publisher remains queue-gated.
 on:
   push:
     branches: [main]

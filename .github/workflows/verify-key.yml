@@ -1,0 +1,36 @@
+name: Verify Binance Square API Key
+
+# Manual-only authentication check. It never uploads media or publishes a post.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: binance-square-key-verification
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
+    steps:
+      - name: Download repository snapshot (SHA-256 compatible)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsSL -H "Accept: application/vnd.github+json" -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/tarball/${GITHUB_SHA}" -o /tmp/repository.tar.gz
+          tar -xzf /tmp/repository.tar.gz --strip-components=1 -C "$GITHUB_WORKSPACE"
+          test -f scripts/verify-key.mjs
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Verify Binance Square API authentication (no publishing)
+        run: node scripts/verify-key.mjs

@@ -56,8 +56,10 @@ jobs:
             for (const dirName of ['research/daily', 'research/drafts']) {
               const dir = path.join(root, dirName);
               if (!fs.existsSync(dir)) continue;
-              for (const name of fs.readdirSync(dir).sort()) {
-                if (/^\\d{4}-\\d{2}-\\d{2}\\.(json|md)$/.test(name)) files.push(path.join(dir, name));
+              const names = fs.readdirSync(dir).filter(name => /^\d{4}-\d{2}-\d{2}\.(json|md)$/.test(name)).sort();
+              for (const ext of ['.json', '.md']) {
+                const match = names.filter(name => name.endsWith(ext)).at(-1);
+                if (match) files.push(path.join(dir, match));
               }
             }
             const branch = context.ref.replace('refs/heads/', '');

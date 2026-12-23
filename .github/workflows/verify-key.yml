@@ -3,6 +3,10 @@ name: Verify Binance Square API Key
 # Manual-only authentication check. It never uploads media or publishes a post.
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/verify-key.yml"
 
 permissions:
   contents: read

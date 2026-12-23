@@ -5,8 +5,28 @@ import { fileURLToPath } from "node:url";
 export const FEEDS = [
   { name: "CoinDesk", url: "https://www.coindesk.com/arc/outboundfeeds/rss/", domains: ["coindesk.com"] },
   { name: "Cointelegraph", url: "https://cointelegraph.com/rss", domains: ["cointelegraph.com"] },
+  { name: "Decrypt", url: "https://decrypt.co/feed", domains: ["decrypt.co"] },
+  { name: "The Block", url: "https://www.theblock.co/rss.xml", domains: ["theblock.co"] },
   { name: "Bitcoin Magazine", url: "https://bitcoinmagazine.com/.rss/full/", domains: ["bitcoinmagazine.com"] }
 ];
+
+export const TOPIC_RULES = [
+  ["bitcoin", /bitcoin|\\bbtc\\b|lightning network/i],
+  ["ethereum", /ethereum|\\beth\\b|ether|layer[- ]?2|rollup/i],
+  ["defi", /defi|decentralized finance|uniswap|aave|lending protocol|liquidity pool/i],
+  ["stablecoins", /stablecoin|usdt|usdc|dai|digital dollar/i],
+  ["altcoins", /altcoin|solana|\\bsol\\b|xrp|ripple|bnb|dogecoin|\\bdoge\\b|cardano|\\bada\\b|avalanche|\\bavax\\b|pepe|memecoin/i],
+  ["exchanges", /binance|coinbase|kraken|bybit|exchange|trading platform/i],
+  ["regulation", /regulat|sec |cftc|court|lawsuit|legislation|compliance|approval/i],
+  ["security", /hack|exploit|security|scam|phishing|breach|stolen|vulnerab/i],
+  ["institutional", /etf|institutional|blackrock|fidelity|grayscale|treasury|bank|asset manager/i],
+  ["web3", /web3|nft|gaming|metaverse|tokenization|real.world asset|identity/i]
+];
+
+export function classifyTopic(value = "") {
+  for (const [topic, pattern] of TOPIC_RULES) if (pattern.test(value)) return topic;
+  return "crypto-markets";
+}
 
 function decode(value = "") {
   return value

@@ -1,23 +1,29 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { containsPublicLink, assertNoPublicLinks } from "../scripts/post-policy.mjs";
+import { stripPublicLinks, sanitizePost } from "../scripts/post-policy.mjs";
 
-test("detects direct URLs and www links in public post copy", () => {
-  assert.equal(containsPublicLink("Read https://example.com/story"), true);
-  assert.equal(containsPublicLink("Visit www.example.com"), true);
-  assert.equal(containsPublicLink("Source: example.com"), true);
-  assert.equal(containsPublicLink("Source: EXAMPLE.COM"), true);
+test("removes direct URLs, www links and bare domains", () => {
+  assert.equal(stripPublicLinks("Read https://example.com/story for details"), "Read for details");
+  assert.equal(stripPublicLinks("Visit www.example.com today"), "Visit today");
+  assert.equal(stripPublicLinks("Source: example.com"), "Source:");
+  assert.equal(stripPublicLinks("Source: EXAMPLE.COM"), "Source:");
 });
 
-test("detects markdown links in public post copy", () => {
-  assert.equal(containsPublicLink("Read [the report](https://example.com/report)"), true);
+test("keeps Markdown link labels while removing destinations", () => {
+  assert.equal(stripPublicLinks("Read [the report](https://example.com/report) today"), "Read the report today");
 });
 
-test("allows source URLs in queue metadata while public copy remains link-free", () => {
-  assert.doesNotThrow(() => assertNoPublicLinks({ text: "Bitcoin markets are volatile. What signals are you watching?", sources: ["https://example.com/research"] }));
+test("sanitizes public title and text but preserves source metadata", () => {
+  const item = sanitizePost({
+    title: "Market update — https://example.com",
+    text: "Bitcoin is moving. Read [analysis](https://example.com/report).",
+    sources: ["https://example.com/report"]
+  });
+  assert.equal(item.title, "Market update —");
+  assert.equal(item.text, "Bitcoin is moving. Read analysis.");
+  assert.deepEqual(item.sources, ["https://example.com/report"]);
 });
 
-test("rejects links in post text and title before publisher invocation", () => {
-  assert.throws(() => assertNoPublicLinks({ title: "Market update", text: "Full source: https://example.com" }, "sample.json"), /contains a link/);
-  assert.throws(() => assertNoPublicLinks({ title: "More at www.example.com", text: "Original analysis" }), /contains a link/);
+test("does not turn link-only copy into publishable text", () => {
+  assert.equal(stripPublicLinks("https://example.com"), "");
 });

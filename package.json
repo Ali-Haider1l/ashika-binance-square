@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Verified-queue GitHub Actions publisher for Binance Square",
+  "description": "Research-first verified-queue publisher for Binance Square",
   "scripts": {
-    "publish": "node scripts/publish.mjs"
+    "publish": "node scripts/publish.mjs",
+    "research": "node scripts/research.mjs"
   },
   "engines": {
     "node": ">=20"

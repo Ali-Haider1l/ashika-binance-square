@@ -1,0 +1,13 @@
+{
+  "name": "ashika-binance-square",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Verified-queue GitHub Actions publisher for Binance Square",
+  "scripts": {
+    "publish": "node scripts/publish.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

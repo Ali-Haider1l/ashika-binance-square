@@ -1,6 +1,6 @@
 # Ashika Binance Square Publisher
 
-A GitHub Actions-based Binance Square publisher with a separate no-AI crypto research collector.
+A GitHub Actions-based Binance Square auto publisher with a no-paid-AI source-attributed news queue. It checks publisher pages before creating posts; it does not claim independent confirmation of the underlying events.
 
 ## Research pipeline (no paid AI key required)
 
@@ -13,7 +13,7 @@ It collects:
 
 Research reports are saved under `research/daily/YYYY-MM-DD.md` and `.json`. The workflow also creates up to three editorial draft starters under `research/drafts/YYYY-MM-DD.md` and `.json`.
 
-**Important:** this is a research collector, not an AI writer or an independent fact-checker. RSS headlines, snippets and market snapshots are leads only. Open original sources and verify every material claim, date, number and context. The workflow can create up to three **draft starters** from the market snapshot and news leads. They are explicitly marked `verified: false`, `publishable: false`, and `needs_human_review`. They remain under `research/drafts/`; they are never copied into `queue/pending/`, never auto-approved and never published. Open original sources, verify claims, and add original analysis before manually creating a queue item.
+**Important:** no AI provider or paid AI key is required. The research workflow collects RSS and market leads and writes human-review draft starters; those starters remain unverified and are never copied into the publishing queue. Separately, immediately before each scheduled publish run, `scripts/auto-queue.mjs` checks fresh articles from CoinDesk, Cointelegraph and Bitcoin Magazine. It fetches the original publisher page over HTTPS, checks the canonical URL and matches the page title to the RSS headline, then uses only the publisher's own page description to create a clearly attributed news brief. The automated check verifies the source attribution and metadata, not the underlying event independently; the public post explicitly says it is source-attributed, not independent confirmation. If the page cannot be checked or the metadata does not match, it skips that candidate rather than inventing a post.
 
 ## Publishing safety model
 
@@ -22,7 +22,7 @@ Research reports are saved under `research/daily/YYYY-MM-DD.md` and `.json`. The
 - The publisher does not independently fact-check or generate claims.
 - Before publishing, the publisher automatically removes URLs, www links and bare domains from public post text and titles. Markdown links keep their readable label but lose the destination. Source URLs remain in the queue item `sources` metadata for audit and are never sent as public post copy. A post is not rejected just because it contains a link; it is skipped only if removing links leaves its required text/title empty or another safety check fails.
 - The live hard cap is **6 posts per Bangladesh calendar day**, at 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Asia/Dhaka. Each run publishes at most one queued item.
-- Posts are queue-gated: only individually verified and approved items in `queue/pending/` can publish. Research draft starters are not publish-ready and are never auto-queued.
+- Posts are queue-gated: manually supplied items still require `verified: true`, sources and fact-check notes. When the queue is empty, the automatic source verifier may create one source-attributed item after checking an allowlisted publisher page. It never promotes research draft starters.
 - If fewer than six approved queue items are available, fewer than six posts will publish. The system does not fabricate or repeat content to fill slots.
 - Published items are moved to `queue/published/YYYY-MM-DD/` to prevent reposting.
 - Never commit API keys, tokens, or other secrets.

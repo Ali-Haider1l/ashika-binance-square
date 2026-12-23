@@ -9,7 +9,7 @@ on:
       - ".github/workflows/publish.yml"
       - "queue/pending/*.json"
   schedule:
-    - cron: "0 9,15,21 * * *"
+    - cron: "0 6,9,12,15,18,21 * * *"
       timezone: "Asia/Dhaka"
   workflow_dispatch:
 
@@ -26,7 +26,7 @@ jobs:
     timeout-minutes: 20
     env:
       BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
-      MAX_POSTS_PER_DAY: "3"
+      MAX_POSTS_PER_DAY: "6"
     steps:
       - name: Download repository snapshot (SHA-256 compatible)
         env:

@@ -68,3 +68,5 @@ test("uses broad multi-publisher coverage with Bitcoin Magazine as one source", 
   assert.ok(FEEDS.some(feed => feed.name === "The Block"));
   assert.equal(FEEDS.filter(feed => feed.name === "Bitcoin Magazine").length, 1);
 });
+
+// Keep the multi-topic coverage suite part of the automated CI checks.

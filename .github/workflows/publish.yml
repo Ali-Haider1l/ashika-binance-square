@@ -53,7 +53,7 @@ jobs:
           git clone --depth 1 https://github.com/binance/binance-skills-hub.git .binance-skills
 
       - name: Publish one verified queue item
-        run: npm run publish
+        run: node scripts/auto-queue.mjs\n\n      - name: Run automation safety tests\n        run: npm test\n\n      - name: Publish one verified queue item\n        run: npm run publish
 
       - name: Sync queue state through GitHub Contents API
         uses: actions/github-script@v7

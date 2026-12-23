@@ -21,3 +21,33 @@ test("requires meaningful title overlap", () => {
   assert.equal(titlesMatch("Bitcoin market update", "Bitcoin market update | CoinDesk"), true);
   assert.equal(titlesMatch("Bitcoin market update", "Ethereum ETF launches today"), false);
 });
+
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { createOneQueueItem } from "../scripts/auto-queue.mjs";
+
+test("creates one source-attributed queue item only after publisher page metadata matches", async () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "ashika-square-"));
+  const feedXml = '<rss><channel><item><title>Bitcoin market update</title><link>https://www.coindesk.com/news/bitcoin-market-update/</link><description>Feed summary.</description></item></channel></rss>';
+  const pageHtml = '<html><head><meta property="og:title" content="Bitcoin market update | CoinDesk"><meta property="og:description" content="A detailed report description from the publisher page that is long enough to support an attributed news brief and includes meaningful context for readers."><link rel="canonical" href="https://www.coindesk.com/news/bitcoin-market-update/"></head></html>';
+  let calls = 0;
+  const fetchImpl = async url => {
+    calls++;
+    if (String(url).includes("/rss/")) return { ok: true, text: async () => feedXml };
+    return { ok: true, url: "https://www.coindesk.com/news/bitcoin-market-update/", text: async () => pageHtml };
+  };
+  try {
+    const result = await createOneQueueItem({ root, fetchImpl, now: new Date("2026-12-24T00:00:00Z") });
+    assert.equal(result.status, "queued");
+    assert.equal(calls, 2);
+    const file = path.join(root, "queue", "pending", result.filename);
+    const item = JSON.parse(fs.readFileSync(file, "utf8"));
+    assert.equal(item.verified, true);
+    assert.equal(item.verification.status, "source_attribution_verified");
+    assert.match(item.text, /^CoinDesk reports:/);
+    assert.equal(item.sources[0], "https://www.coindesk.com/news/bitcoin-market-update/");
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});

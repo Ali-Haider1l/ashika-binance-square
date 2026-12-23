@@ -20,7 +20,7 @@ Research reports are saved under `research/daily/YYYY-MM-DD.md` and `.json`. The
 - Only queue content after checking every factual claim against reliable sources.
 - Every queue item must include `verified: true`, a non-empty `sources` list, a short `factCheckNotes` field and original post text.
 - The publisher does not independently fact-check or generate claims.
-- Public post text and titles are blocked if they contain URLs, domains, www links or Markdown links. Keep audit/source URLs only in the queue item sources metadata; those URLs are not sent as post copy.
+- Before publishing, the publisher automatically removes URLs, www links and bare domains from public post text and titles. Markdown links keep their readable label but lose the destination. Source URLs remain in the queue item `sources` metadata for audit and are never sent as public post copy. A post is not rejected just because it contains a link; it is skipped only if removing links leaves its required text/title empty or another safety check fails.
 - The live hard cap is **6 posts per Bangladesh calendar day**, at 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Asia/Dhaka. Each run publishes at most one queued item.
 - Posts are queue-gated: only individually verified and approved items in `queue/pending/` can publish. Research draft starters are not publish-ready and are never auto-queued.
 - If fewer than six approved queue items are available, fewer than six posts will publish. The system does not fabricate or repeat content to fill slots.

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "dateDhaka": "2026-12-25",
+  "mode": "draft-only-human-review-required",
+  "disclaimer": "These are editorial starters, not verified facts or approved posts. Never publish without opening the original sources, checking all claims and adding original analysis.",
+  "drafts": [
+    {
+      "id": "market-bitcoin",
+      "type": "market_snapshot",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h"
+      ],
+      "sourceNotes": "CoinGecko public API snapshot only. Recheck the live price, percentage change, timestamp and methodology before publication.",
+      "capturedAt": "2026-12-24T22:23:02.730Z",
+      "text": "Market check: BTC was recorded at $48987 with a 24-hour change of 3.98047% (up) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-24T22:21:51.000Z\n\n#Crypto #MarketUpdate"
+    },
+    {
+      "id": "news-1-aHR0cHM6Ly93",
+      "type": "news_editorial_starter",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+      ],
+      "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
+      "capturedAt": "2026-12-24T22:23:02.730Z",
+      "text": "A crypto story to examine: Live updates: Bitcoin fails to reach $50,000 after earlier push\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+    },
+    {
+      "id": "news-2-aHR0cHM6Ly93",
+      "type": "news_editorial_starter",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+      ],
+      "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
+      "capturedAt": "2026-12-24T22:23:02.730Z",
+      "text": "A crypto story to examine: Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+    }
+  ]
+}

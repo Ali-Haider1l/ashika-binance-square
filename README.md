@@ -21,9 +21,10 @@ Research reports are saved under `research/daily/YYYY-MM-DD.md` and `.json`. The
 - Every queue item must include `verified: true`, a non-empty `sources` list, a short `factCheckNotes` field and original post text.
 - The publisher does not independently fact-check or generate claims.
 - Before publishing, the publisher automatically removes URLs, www links and bare domains from public post text and titles. Markdown links keep their readable label but lose the destination. Source URLs remain in the queue item `sources` metadata for audit and are never sent as public post copy. A post is not rejected just because it contains a link; it is skipped only if removing links leaves its required text/title empty or another safety check fails.
-- The live hard cap is **6 posts per Bangladesh calendar day**, at 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Asia/Dhaka. Each run publishes at most one queued item.
-- Posts are queue-gated: manually supplied items still require `verified: true`, sources and fact-check notes. When the queue is empty, the automatic source verifier may create one source-attributed item after checking an allowlisted publisher page. It never promotes research draft starters.
-- If fewer than six approved queue items are available, fewer than six posts will publish. The system does not fabricate or repeat content to fill slots.
+- The live hard cap is **6 posts per Bangladesh calendar day**, at 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Asia/Dhaka. Each run publishes at most one item.
+- The publisher is schedule-only (plus manual dispatch). Queue-file pushes do not start publishing, preventing overlapping push runs from publishing the same stale queue snapshot.
+- Each scheduled run checks the queue. If empty, it attempts to create one source-attributed item from a fresh allowlisted publisher page; if no candidate passes verification, it skips that slot rather than inventing content.
+- If fewer than six distinct approved source items are available during the day, fewer than six posts will publish. The system does not fabricate or repeat content to fill slots.
 - Published items are moved to `queue/published/YYYY-MM-DD/` to prevent reposting.
 - Never commit API keys, tokens, or other secrets.
 
@@ -56,7 +57,7 @@ Supported types: `text`, `article`, `image` and `video`. See `queue/pending/READ
 
 ## 3. Publisher schedule
 
-Automatic runs are scheduled at 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Bangladesh time. Each run publishes at most one verified, approved queue item. The hard daily cap is six. Manual dispatch and queue-file pushes are also subject to the same six-post daily cap.
+Automatic runs are scheduled at 06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Bangladesh time. GitHub Actions cron uses UTC, so the configured schedule is `0 0,3,6,9,12,15 * * *`. GitHub may start scheduled jobs a little after the exact minute during busy periods. Each run publishes at most one verified item, and the hard daily cap is six. Manual dispatch is also subject to the same daily cap.
 
 ## Official publisher skill
 

@@ -1,15 +1,11 @@
 name: Binance Square Auto Publisher
 
-# Queue-gated publisher. Uses GitHub's archive + Contents API instead of git checkout,
-# avoiding the repository's SHA-256 object-format incompatibility with git clients.
+# One scheduled run per publishing slot. Do not publish on queue-file pushes:
+# multiple commits can otherwise race and publish the same stale queue snapshot.
 on:
-  push:
-    branches: [main]
-    paths:
-      - "queue/pending/*.json"
   schedule:
-    - cron: "0 6,9,12,15,18,21 * * *"
-      timezone: "Asia/Dhaka"
+    # Bangladesh time (UTC+6): 06:00, 09:00, 12:00, 15:00, 18:00, 21:00
+    - cron: "0 0,3,6,9,12,15 * * *"
   workflow_dispatch:
 
 permissions:

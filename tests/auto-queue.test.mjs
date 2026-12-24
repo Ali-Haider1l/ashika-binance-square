@@ -40,13 +40,15 @@ test("creates one source-attributed queue item only after publisher page metadat
   try {
     const result = await createOneQueueItem({ root, fetchImpl, now: new Date("2026-12-24T00:00:00Z") });
     assert.equal(result.status, "queued");
-    assert.equal(calls, 2);
+    // Five configured feeds are checked; only the matching candidate page is fetched.
+    assert.equal(calls, FEEDS.length + 1);
     const file = path.join(root, "queue", "pending", result.filename);
     const item = JSON.parse(fs.readFileSync(file, "utf8"));
     assert.equal(item.verified, true);
     assert.equal(item.verification.status, "source_attribution_verified");
     assert.match(item.text, /^CoinDesk reports:/);
     assert.equal(item.sources[0], "https://www.coindesk.com/news/bitcoin-market-update/");
+    assert.equal(fs.readdirSync(path.join(root, "queue", "pending")).length, 1);
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }
@@ -68,5 +70,3 @@ test("uses broad multi-publisher coverage with Bitcoin Magazine as one source", 
   assert.ok(FEEDS.some(feed => feed.name === "The Block"));
   assert.equal(FEEDS.filter(feed => feed.name === "Bitcoin Magazine").length, 1);
 });
-
-// Keep the multi-topic coverage suite part of the automated CI checks.

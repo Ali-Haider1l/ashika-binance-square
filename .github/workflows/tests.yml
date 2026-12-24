@@ -6,6 +6,8 @@ on:
     paths:
       - "scripts/**"
       - "tests/**"
+      - ".github/workflows/publish.yml"
+      - ".github/workflows/tests.yml"
       - "package.json"
   workflow_dispatch:
 
@@ -16,7 +18,14 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Download repository snapshot (SHA-256 compatible)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fsSL -H "Accept: application/vnd.github+json" -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/tarball/${GITHUB_SHA}" -o /tmp/repository.tar.gz
+          tar -xzf /tmp/repository.tar.gz --strip-components=1 -C "$GITHUB_WORKSPACE"
+          test -f package.json
       - uses: actions/setup-node@v4
         with:
           node-version: "20"

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dateDhaka": "2026-12-24",
-  "capturedAt": "2026-12-23T19:32:23.864Z",
+  "capturedAt": "2026-12-24T02:59:45.123Z",
   "mode": "research-only-no-ai-no-publishing",
   "disclaimer": "Collected headlines and market snapshots are leads for human review, not verified facts or publish-ready copy. Open every source and independently verify material claims before drafting or publishing.",
   "feeds": [
@@ -37,121 +37,121 @@
         "symbol": "btc",
         "name": "Bitcoin",
         "rank": 1,
-        "priceUsd": 47037,
-        "marketCapUsd": 946581552259,
-        "volume24hUsd": 34204603413,
-        "change24hPct": 3.92775,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 47129,
+        "marketCapUsd": 948435293523,
+        "volume24hUsd": 22256999815,
+        "change24hPct": -0.23636,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "ethereum",
         "symbol": "eth",
         "name": "Ethereum",
         "rank": 2,
-        "priceUsd": 1512.96,
-        "marketCapUsd": 185079043695,
-        "volume24hUsd": 11879982335,
-        "change24hPct": 2.66304,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 1532.43,
+        "marketCapUsd": 187465562051,
+        "volume24hUsd": 8253314897,
+        "change24hPct": 0.60769,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "tether",
         "symbol": "usdt",
         "name": "Tether",
         "rank": 3,
-        "priceUsd": 0.999134,
-        "marketCapUsd": 169780494591,
-        "volume24hUsd": 50378309991,
-        "change24hPct": -0.00075,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.999099,
+        "marketCapUsd": 169774426153,
+        "volume24hUsd": 35616013245,
+        "change24hPct": 0.00713,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "usd-coin",
         "symbol": "usdc",
         "name": "USDC",
         "rank": 4,
-        "priceUsd": 0.999582,
-        "marketCapUsd": 68635436727,
-        "volume24hUsd": 14414042344,
-        "change24hPct": 0.00071,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.999677,
+        "marketCapUsd": 68693388587,
+        "volume24hUsd": 10532792016,
+        "change24hPct": 0.01673,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "binancecoin",
         "symbol": "bnb",
         "name": "BNB",
         "rank": 5,
-        "priceUsd": 453.09,
-        "marketCapUsd": 59584561852,
-        "volume24hUsd": 568202250,
-        "change24hPct": 2.32642,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 453.49,
+        "marketCapUsd": 59637037951,
+        "volume24hUsd": 378672710,
+        "change24hPct": 0.4846,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "ripple",
         "symbol": "xrp",
         "name": "XRP",
         "rank": 6,
-        "priceUsd": 0.771112,
-        "marketCapUsd": 49155782389,
-        "volume24hUsd": 1678620195,
-        "change24hPct": 4.04644,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.775122,
+        "marketCapUsd": 49411384095,
+        "volume24hUsd": 1184846555,
+        "change24hPct": 1.19939,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "solana",
         "symbol": "sol",
         "name": "Solana",
         "rank": 7,
-        "priceUsd": 59.3,
-        "marketCapUsd": 35372243099,
-        "volume24hUsd": 3817552490,
-        "change24hPct": 3.11589,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 59.08,
+        "marketCapUsd": 35240245384,
+        "volume24hUsd": 2844659254,
+        "change24hPct": 0.47145,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "figure-heloc",
         "symbol": "figr_heloc",
         "name": "Figure Heloc",
         "rank": 8,
-        "priceUsd": 1.042,
-        "marketCapUsd": 29908945677,
-        "volume24hUsd": 174413279,
-        "change24hPct": 3.94849,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 1.028,
+        "marketCapUsd": 29490724599,
+        "volume24hUsd": 678312595,
+        "change24hPct": -0.5695,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "tron",
         "symbol": "trx",
         "name": "TRON",
         "rank": 9,
-        "priceUsd": 0.28311,
-        "marketCapUsd": 26924556928,
-        "volume24hUsd": 403794792,
-        "change24hPct": 1.48031,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.284861,
+        "marketCapUsd": 27091111815,
+        "volume24hUsd": 326645643,
+        "change24hPct": 0.54269,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "hyperliquid",
         "symbol": "hype",
         "name": "Hyperliquid",
         "rank": 10,
-        "priceUsd": 68.57,
-        "marketCapUsd": 16125547711,
-        "volume24hUsd": 1056007005,
-        "change24hPct": 5.96298,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 68.15,
+        "marketCapUsd": 16025242576,
+        "volume24hUsd": 742441711,
+        "change24hPct": 2.35797,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "zcash",
         "symbol": "zec",
         "name": "Zcash",
         "rank": 11,
-        "priceUsd": 715.91,
-        "marketCapUsd": 12242608008,
-        "volume24hUsd": 1762767507,
-        "change24hPct": 19.1602,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 705.11,
+        "marketCapUsd": 12057905366,
+        "volume24hUsd": 905469295,
+        "change24hPct": -3.57928,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "leo-token",
@@ -159,105 +159,105 @@
         "name": "LEO Token",
         "rank": 12,
         "priceUsd": 8.89,
-        "marketCapUsd": 8175120389,
-        "volume24hUsd": 702755,
-        "change24hPct": -0.96872,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "marketCapUsd": 8181372082,
+        "volume24hUsd": 738793,
+        "change24hPct": -1.24317,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "dogecoin",
         "symbol": "doge",
         "name": "Dogecoin",
         "rank": 13,
-        "priceUsd": 0.04907571,
-        "marketCapUsd": 7714925597,
-        "volume24hUsd": 523800515,
-        "change24hPct": 2.69109,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.04982959,
+        "marketCapUsd": 7833439799,
+        "volume24hUsd": 363917970,
+        "change24hPct": 0.53101,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "usds",
         "symbol": "usds",
         "name": "USDS",
         "rank": 14,
-        "priceUsd": 1,
-        "marketCapUsd": 7526379379,
-        "volume24hUsd": 194895015,
-        "change24hPct": -0.00195,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.999985,
+        "marketCapUsd": 7538414732,
+        "volume24hUsd": 165006940,
+        "change24hPct": -0.00417,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "monero",
         "symbol": "xmr",
         "name": "Monero",
         "rank": 15,
-        "priceUsd": 367.5,
-        "marketCapUsd": 6926505406,
-        "volume24hUsd": 73120233,
-        "change24hPct": -0.16101,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 375.79,
+        "marketCapUsd": 7082838476,
+        "volume24hUsd": 62279082,
+        "change24hPct": 0.84385,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
         "rank": 16,
-        "priceUsd": 7.68,
-        "marketCapUsd": 5974126036,
-        "volume24hUsd": 167615397,
-        "change24hPct": 1.80549,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 7.78,
+        "marketCapUsd": 6050123120,
+        "volume24hUsd": 123551647,
+        "change24hPct": 1.29018,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "whitebit",
         "symbol": "wbt",
         "name": "WhiteBIT Coin",
         "rank": 17,
-        "priceUsd": 48.23,
-        "marketCapUsd": 5714523337,
-        "volume24hUsd": 122052723,
-        "change24hPct": 3.50998,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 48.45,
+        "marketCapUsd": 5739540980,
+        "volume24hUsd": 100233491,
+        "change24hPct": -0.17801,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "ethena-usde",
         "symbol": "usde",
         "name": "Ethena USDe",
         "rank": 18,
-        "priceUsd": 0.999528,
-        "marketCapUsd": 4807438766,
-        "volume24hUsd": 45831372,
-        "change24hPct": 0.06365,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.99945,
+        "marketCapUsd": 4807063963,
+        "volume24hUsd": 36451639,
+        "change24hPct": 0.03731,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "cardano",
         "symbol": "ada",
         "name": "Cardano",
         "rank": 19,
-        "priceUsd": 0.126478,
-        "marketCapUsd": 4757514879,
-        "volume24hUsd": 350260845,
-        "change24hPct": 2.85076,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.127616,
+        "marketCapUsd": 4800309546,
+        "volume24hUsd": 224813629,
+        "change24hPct": 1.29237,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       },
       {
         "id": "dai",
         "symbol": "dai",
         "name": "Dai",
         "rank": 20,
-        "priceUsd": 1,
-        "marketCapUsd": 4234409555,
-        "volume24hUsd": 197247321,
-        "change24hPct": 0.0354,
-        "observedAt": "2026-12-23T19:30:44.000Z"
+        "priceUsd": 0.999979,
+        "marketCapUsd": 4233199648,
+        "volume24hUsd": 159898665,
+        "change24hPct": 0.01787,
+        "observedAt": "2026-12-24T02:57:44.000Z"
       }
     ]
   },
   "articles": [
     {
       "source": "CoinDesk",
-      "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
       "publishedAt": "Wed, 23 Dec 2026 12:56:21 +0000",
       "summary": "Crypto was giving back some of its Tuesday gains as the Fed remains on track to further tighten monetary policy in early 2027."
@@ -362,6 +362,34 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 02:53:07 +0000",
+      "summary": "Tether froze more than $3.7 billion in illicit assets this year."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 01:28:26 +0000",
+      "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 00:20:48 +0000",
+      "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 23 Dec 2026 21:19:00 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
       "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Wed, 23 Dec 2026 19:00:13 +0000",
@@ -438,32 +466,25 @@
       "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations."
     },
     {
-      "source": "Cointelegraph",
-      "title": "Governments take services offline as AI hackers threaten Christmas",
-      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 04:07:23 +0000",
-      "summary": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays."
+      "source": "Bitcoin Magazine",
+      "title": "Allen Helm: Bitcoin Treasury Company 2027 Outlook &#124; MSTR, ASST, MTPLF",
+      "url": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+      "publishedAt": "Wed, 23 Dec 2026 23:15:20 +0000",
+      "summary": "&#9654; Bitcoin Magazine Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF Bitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet. This post Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF first appeared on Bitcoin Magazine and is written by Patrick Green ."
     },
     {
-      "source": "Cointelegraph",
-      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-      "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 00:55:18 +0000",
-      "summary": "The bipartisan letter was sent to 48 financial industry organizations, including four crypto groups, amid growing concerns over advances in AI-powered cryptanalysis."
+      "source": "Bitcoin Magazine",
+      "title": "Tether’s USDT Launches on the Bitcoin Network &#124; Viktor Ihnatiuk, UTEXO",
+      "url": "https://bitcoinmagazine.com/videos/tethers-usdt-launches-on-the-bitcoin-network-viktor-ihnatiuk-utexo",
+      "publishedAt": "Wed, 23 Dec 2026 22:15:30 +0000",
+      "summary": "&#9654; Bitcoin Magazine Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO UTEXO co-founder Viktor Ihnatiuk joins BMTV on the day of the first mainnet issuance of Tether's USDT on the Bitcoin network. This post Tether’s USDT Launches on the Bitcoin Network | Viktor Ihnatiuk, UTEXO first appeared on Bitcoin Magazine and is written by Patrick Green ."
     },
     {
-      "source": "Cointelegraph",
-      "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 22 Dec 2026 23:02:28 +0000",
-      "summary": "Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 22 Dec 2026 20:29:20 +0000",
-      "summary": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider."
+      "source": "Bitcoin Magazine",
+      "title": "T. Rowe Price’s Blue Macellari: Fed Pivot &#038; Quantum Upgrade Prime Bitcoin for a 2027 Rebound",
+      "url": "https://bitcoinmagazine.com/videos/t-rowe-prices-blue-macellari-fed-pivot-quantum-upgrade-prime-bitcoin-for-a-2027-rebound",
+      "publishedAt": "Wed, 23 Dec 2026 21:25:11 +0000",
+      "summary": "&#9654; Bitcoin Magazine T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound T. This post T. Rowe Price’s Blue Macellari: Fed Pivot & Quantum Upgrade Prime Bitcoin for a 2027 Rebound first appeared on Bitcoin Magazine and is written by Patrick Green ."
     },
     {
       "source": "Bitcoin Magazine",
@@ -513,27 +534,6 @@
       "url": "https://bitcoinmagazine.com/news/independent-evaluator-says-anthropics",
       "publishedAt": "Wed, 23 Dec 2026 15:16:58 +0000",
       "summary": "Bitcoin Magazine Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew METR said Tuesday that Anthropic’s Model 4 tried to hide evidence of cheating in more than 40% of runs in some tests, and it found gaps in the company’s monitoring. This post Independent Evaluator Says Anthropic’s AI Agents Lied and Cheated More Than the Company Knew first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin",
-      "url": "https://bitcoinmagazine.com/culture/illinois-bitcoin-tax-vagabond",
-      "publishedAt": "Wed, 23 Dec 2026 09:32:00 +0000",
-      "summary": "Bitcoin Magazine New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin State aims to collect millions through taxing 0.2% of all Illinois bitcoin transactions in the state, starting in July 2027 This post New Illinois Bitcoin Tax: 324 Merchants Now Accepting Bitcoin first appeared on Bitcoin Magazine and is written by Vagabond ."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon",
-      "url": "https://bitcoinmagazine.com/videos/matt-crosbys-bitcoin-2027-macro-outlook-new-all-time-high-on-the-horizon",
-      "publishedAt": "Tue, 22 Dec 2026 22:30:34 +0000",
-      "summary": "&#9654; Bitcoin Magazine Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon Look Into Bitcoin research director Matt Crosby shares his 2027 macro outlook for Bitcoin, saying six figures and a new all-time high could be on the horizon. This post Matt Crosby’s Bitcoin 2027 Macro Outlook: New All-Time High on the Horizon first appeared on Bitcoin Magazine and is written by Patrick Green ."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin",
-      "url": "https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
-      "publishedAt": "Tue, 22 Dec 2026 22:30:00 +0000",
-      "summary": "Bitcoin Magazine Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin Gurevich pleaded guilty to three counts of money laundering tied to 103 WBTC and 300 WETH stolen from the Nomad Bridge, and faces sentencing on March 22, 2027. This post Nomad Exploiter Pleads Guilty to Laundering $2.89 Million, Including Wrapped Bitcoin first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
     }
   ]
 }

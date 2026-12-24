@@ -14,8 +14,8 @@
         "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h"
       ],
       "sourceNotes": "CoinGecko public API snapshot only. Recheck the live price, percentage change, timestamp and methodology before publication.",
-      "capturedAt": "2026-12-23T19:32:23.864Z",
-      "text": "Market check: BTC was recorded at $47037 with a 24-hour change of 3.92775% (up) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-23T19:30:44.000Z\n\n#Crypto #MarketUpdate"
+      "capturedAt": "2026-12-24T02:59:45.123Z",
+      "text": "Market check: BTC was recorded at $47129 with a 24-hour change of -0.23636% (down) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-24T02:57:44.000Z\n\n#Crypto #MarketUpdate"
     },
     {
       "id": "news-1-aHR0cHM6Ly93",
@@ -27,8 +27,8 @@
         "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
       ],
       "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
-      "capturedAt": "2026-12-23T19:32:23.864Z",
-      "text": "A crypto story to examine: Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+      "capturedAt": "2026-12-24T02:59:45.123Z",
+      "text": "A crypto story to examine: Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
     },
     {
       "id": "news-2-aHR0cHM6Ly93",
@@ -40,7 +40,7 @@
         "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance"
       ],
       "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
-      "capturedAt": "2026-12-23T19:32:23.864Z",
+      "capturedAt": "2026-12-24T02:59:45.123Z",
       "text": "A crypto story to examine: XRP falls 19% in a month as sellers keep the upper hand on Binance\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance"
     }
   ]

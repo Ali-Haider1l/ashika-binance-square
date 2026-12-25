@@ -1,0 +1,20 @@
+{
+  "type": "text",
+  "verified": true,
+  "verification": {
+    "method": "publisher_page_metadata_match",
+    "status": "source_attribution_verified",
+    "publisher": "Decrypt",
+    "topic": "altcoins",
+    "canonicalUrl": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+    "metadataTitleMatched": true,
+    "descriptionFetchedFromPublisherPage": true,
+    "verifiedAt": "2026-12-25T12:51:20.742Z",
+    "scope": "Confirms the named publisher page exists and its page title matches the feed headline. It does not independently prove the underlying event or claim."
+  },
+  "sources": [
+    "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market"
+  ],
+  "factCheckNotes": "Automated source-attribution check: fetched the HTTPS article page from the publisher's allowlisted domain and confirmed its canonical URL, matching page title and publisher-provided description. This verifies what the publisher page says, not the underlying event independently.",
+  "text": "Decrypt reports: The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market - Decrypt\n\nSolana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.\n\nThis is a source-attributed news brief, not independent confirmation of the reported event. I’ll be watching for primary-source details and further confirmation.\n\n#Crypto #CryptoNews #BinanceSquare"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dateDhaka": "2026-12-25",
-  "capturedAt": "2026-12-25T03:58:30.593Z",
+  "capturedAt": "2026-12-25T12:52:47.953Z",
   "mode": "research-only-no-ai-no-publishing",
   "disclaimer": "Collected headlines and market snapshots are leads for human review, not verified facts or publish-ready copy. Open every source and independently verify material claims before drafting or publishing.",
   "feeds": [
@@ -37,77 +37,77 @@
         "symbol": "btc",
         "name": "Bitcoin",
         "rank": 1,
-        "priceUsd": 49333,
-        "marketCapUsd": 992787188378,
-        "volume24hUsd": 37045099920,
-        "change24hPct": 4.75068,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 50256,
+        "marketCapUsd": 1011309688800,
+        "volume24hUsd": 38905099303,
+        "change24hPct": 3.83698,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "ethereum",
         "symbol": "eth",
         "name": "Ethereum",
         "rank": 2,
-        "priceUsd": 1564.04,
-        "marketCapUsd": 191336832547,
-        "volume24hUsd": 11748889159,
-        "change24hPct": 2.37915,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 1607.67,
+        "marketCapUsd": 196663032978,
+        "volume24hUsd": 12567089074,
+        "change24hPct": 2.69642,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "tether",
         "symbol": "usdt",
         "name": "Tether",
         "rank": 3,
-        "priceUsd": 0.999552,
-        "marketCapUsd": 169851464671,
-        "volume24hUsd": 48435770283,
-        "change24hPct": 0.0477,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.999528,
+        "marketCapUsd": 169847351422,
+        "volume24hUsd": 51401624559,
+        "change24hPct": 0.03039,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "usd-coin",
         "symbol": "usdc",
         "name": "USDC",
         "rank": 4,
-        "priceUsd": 0.999769,
-        "marketCapUsd": 69238483836,
-        "volume24hUsd": 13108570853,
-        "change24hPct": 0.01115,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.99977,
+        "marketCapUsd": 69325653313,
+        "volume24hUsd": 13158341267,
+        "change24hPct": 0.00635,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "binancecoin",
         "symbol": "bnb",
         "name": "BNB",
         "rank": 5,
-        "priceUsd": 464.91,
-        "marketCapUsd": 61139612382,
-        "volume24hUsd": 533340801,
-        "change24hPct": 2.7283,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 472.06,
+        "marketCapUsd": 62076056229,
+        "volume24hUsd": 572673214,
+        "change24hPct": 1.99212,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "ripple",
         "symbol": "xrp",
         "name": "XRP",
         "rank": 6,
-        "priceUsd": 0.810042,
-        "marketCapUsd": 51637449062,
-        "volume24hUsd": 2777283381,
-        "change24hPct": 4.19699,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.828889,
+        "marketCapUsd": 52839182155,
+        "volume24hUsd": 2321069122,
+        "change24hPct": 5.35524,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "solana",
         "symbol": "sol",
         "name": "Solana",
         "rank": 7,
-        "priceUsd": 61.42,
-        "marketCapUsd": 36644104908,
-        "volume24hUsd": 2994298365,
-        "change24hPct": 4.07652,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 62.22,
+        "marketCapUsd": 37123712860,
+        "volume24hUsd": 3045879357,
+        "change24hPct": 2.74919,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "figure-heloc",
@@ -115,146 +115,181 @@
         "name": "Figure Heloc",
         "rank": 8,
         "priceUsd": 1.042,
-        "marketCapUsd": 29930565528,
-        "volume24hUsd": 19775405,
-        "change24hPct": 1.54385,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "marketCapUsd": 29928952541,
+        "volume24hUsd": 19774339,
+        "change24hPct": 1.55482,
+        "observedAt": "2026-12-25T10:37:36.000Z"
       },
       {
         "id": "tron",
         "symbol": "trx",
         "name": "TRON",
         "rank": 9,
-        "priceUsd": 0.285884,
-        "marketCapUsd": 27188333081,
-        "volume24hUsd": 231600015,
-        "change24hPct": 0.30309,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.285913,
+        "marketCapUsd": 27192695409,
+        "volume24hUsd": 245048352,
+        "change24hPct": 0.00855,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "hyperliquid",
         "symbol": "hype",
         "name": "Hyperliquid",
         "rank": 10,
-        "priceUsd": 70.45,
-        "marketCapUsd": 16562211650,
-        "volume24hUsd": 677003985,
-        "change24hPct": 3.25572,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 69.71,
+        "marketCapUsd": 16388054588,
+        "volume24hUsd": 687986948,
+        "change24hPct": 0.91734,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "zcash",
         "symbol": "zec",
         "name": "Zcash",
         "rank": 11,
-        "priceUsd": 817.78,
-        "marketCapUsd": 13984631508,
-        "volume24hUsd": 1131384650,
-        "change24hPct": 16.25994,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 819.24,
+        "marketCapUsd": 14010044568,
+        "volume24hUsd": 1100290763,
+        "change24hPct": 9.09495,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "leo-token",
         "symbol": "leo",
         "name": "LEO Token",
         "rank": 12,
-        "priceUsd": 8.91,
-        "marketCapUsd": 8197224765,
-        "volume24hUsd": 819191,
-        "change24hPct": -0.27261,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 8.9,
+        "marketCapUsd": 8183225195,
+        "volume24hUsd": 793336,
+        "change24hPct": 0.16827,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "dogecoin",
         "symbol": "doge",
         "name": "Dogecoin",
         "rank": 13,
-        "priceUsd": 0.050085,
-        "marketCapUsd": 7873565292,
-        "volume24hUsd": 536815875,
-        "change24hPct": 0.40824,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.050903,
+        "marketCapUsd": 8001608435,
+        "volume24hUsd": 530671874,
+        "change24hPct": 1.63495,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "usds",
         "symbol": "usds",
         "name": "USDS",
         "rank": 14,
-        "priceUsd": 0.999919,
-        "marketCapUsd": 7560349042,
-        "volume24hUsd": 156133450,
-        "change24hPct": 0.01325,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.999829,
+        "marketCapUsd": 7576578264,
+        "volume24hUsd": 188447827,
+        "change24hPct": -0.00702,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "monero",
         "symbol": "xmr",
         "name": "Monero",
         "rank": 15,
-        "priceUsd": 389.58,
-        "marketCapUsd": 7342913739,
-        "volume24hUsd": 57829083,
-        "change24hPct": 4.38466,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 392.87,
+        "marketCapUsd": 7404832635,
+        "volume24hUsd": 89313493,
+        "change24hPct": 5.53571,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
         "rank": 16,
-        "priceUsd": 7.91,
-        "marketCapUsd": 6153026984,
-        "volume24hUsd": 180725514,
-        "change24hPct": 2.22626,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 7.99,
+        "marketCapUsd": 6214652530,
+        "volume24hUsd": 187119473,
+        "change24hPct": 1.28648,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "whitebit",
         "symbol": "wbt",
         "name": "WhiteBIT Coin",
         "rank": 17,
-        "priceUsd": 50.29,
-        "marketCapUsd": 5958032900,
-        "volume24hUsd": 151425518,
-        "change24hPct": 3.97437,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 51.35,
+        "marketCapUsd": 6082272839,
+        "volume24hUsd": 154321035,
+        "change24hPct": 3.29608,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "cardano",
         "symbol": "ada",
         "name": "Cardano",
         "rank": 18,
-        "priceUsd": 0.1312,
-        "marketCapUsd": 4935121173,
-        "volume24hUsd": 273651668,
-        "change24hPct": 2.94157,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.132523,
+        "marketCapUsd": 4984732593,
+        "volume24hUsd": 295829626,
+        "change24hPct": 1.64759,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "ethena-usde",
         "symbol": "usde",
         "name": "Ethena USDe",
         "rank": 19,
-        "priceUsd": 0.999779,
-        "marketCapUsd": 4808649152,
-        "volume24hUsd": 15883796,
-        "change24hPct": 0.04044,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.999853,
+        "marketCapUsd": 4808975828,
+        "volume24hUsd": 14191931,
+        "change24hPct": 0.02666,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       },
       {
         "id": "stellar",
         "symbol": "xlm",
         "name": "Stellar",
         "rank": 20,
-        "priceUsd": 0.11979,
-        "marketCapUsd": 4286034761,
-        "volume24hUsd": 106374538,
-        "change24hPct": 4.8875,
-        "observedAt": "2026-12-25T03:57:49.000Z"
+        "priceUsd": 0.120125,
+        "marketCapUsd": 4298375862,
+        "volume24hUsd": 115597667,
+        "change24hPct": 2.953,
+        "observedAt": "2026-12-25T12:51:51.000Z"
       }
     ]
   },
   "articles": [
+    {
+      "source": "CoinDesk",
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "publishedAt": "Fri, 25 Dec 2026 12:30:00 +0000",
+      "summary": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "publishedAt": "Fri, 25 Dec 2026 11:30:00 +0000",
+      "summary": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "publishedAt": "Fri, 25 Dec 2026 09:37:58 +0000",
+      "summary": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "publishedAt": "Fri, 25 Dec 2026 06:45:19 +0000",
+      "summary": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "publishedAt": "Fri, 25 Dec 2026 06:12:21 +0000",
+      "summary": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future."
+    },
     {
       "source": "CoinDesk",
       "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
@@ -326,39 +361,25 @@
       "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
     },
     {
-      "source": "CoinDesk",
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "publishedAt": "Wed, 23 Dec 2026 05:21:39 +0000",
-      "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher."
+      "source": "Cointelegraph",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 25 Dec 2026 09:42:25 +0000",
+      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness."
     },
     {
-      "source": "CoinDesk",
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "publishedAt": "Tue, 22 Dec 2026 22:04:29 +0000",
-      "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
+      "source": "Cointelegraph",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 25 Dec 2026 08:44:07 +0000",
+      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday."
     },
     {
-      "source": "CoinDesk",
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "publishedAt": "Tue, 22 Dec 2026 16:39:20 +0000",
-      "summary": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-      "publishedAt": "Tue, 22 Dec 2026 16:28:39 +0000",
-      "summary": "The stablecoin issuer is betting on growing demand for around-the-clock trading of derivatives linked to stocks, commodities and currencies as it diversifies beyond USDC."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-      "publishedAt": "Tue, 22 Dec 2026 13:42:49 +0000",
-      "summary": "Payward said earlier it is targeting more than $1 billion in combined fundraising across three token offerings planned for January."
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 25 Dec 2026 06:00:00 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "source": "Cointelegraph",
@@ -387,13 +408,6 @@
       "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Thu, 24 Dec 2026 16:26:00 +0000",
       "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 24 Dec 2026 13:25:01 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "source": "Cointelegraph",
@@ -450,20 +464,6 @@
       "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Wed, 23 Dec 2026 19:00:13 +0000",
       "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 18:08:28 +0000",
-      "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 17:40:18 +0000",
-      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December."
     },
     {
       "source": "Bitcoin Magazine",

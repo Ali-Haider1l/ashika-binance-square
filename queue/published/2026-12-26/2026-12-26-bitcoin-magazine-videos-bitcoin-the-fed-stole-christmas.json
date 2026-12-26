@@ -1,0 +1,20 @@
+{
+  "type": "text",
+  "verified": true,
+  "verification": {
+    "method": "publisher_page_metadata_match",
+    "status": "source_attribution_verified",
+    "publisher": "Bitcoin Magazine",
+    "topic": "bitcoin",
+    "canonicalUrl": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+    "metadataTitleMatched": true,
+    "descriptionFetchedFromPublisherPage": true,
+    "verifiedAt": "2026-12-26T03:53:30.092Z",
+    "scope": "Confirms the named publisher page exists and its page title matches the feed headline. It does not independently prove the underlying event or claim."
+  },
+  "sources": [
+    "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas"
+  ],
+  "factCheckNotes": "Automated source-attribution check: fetched the HTTPS article page from the publisher's allowlisted domain and confirmed its canonical URL, matching page title and publisher-provided description. This verifies what the publisher page says, not the underlying event independently.",
+  "text": "Bitcoin Magazine reports: Bitcoin: The Fed Stole Christmas\n\nBMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas.\n\nThis is a source-attributed news brief, not independent confirmation of the reported event. I’ll be watching for primary-source details and further confirmation.\n\n#Crypto #CryptoNews #BinanceSquare"
+}

@@ -14,8 +14,8 @@
         "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h"
       ],
       "sourceNotes": "CoinGecko public API snapshot only. Recheck the live price, percentage change, timestamp and methodology before publication.",
-      "capturedAt": "2026-12-26T03:57:08.421Z",
-      "text": "Market check: BTC was recorded at $49243 with a 24-hour change of -0.13711% (down) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-26T03:55:55.000Z\n\n#Crypto #MarketUpdate"
+      "capturedAt": "2026-12-26T12:11:12.558Z",
+      "text": "Market check: BTC was recorded at $49280 with a 24-hour change of -2.1056% (down) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-26T12:09:48.000Z\n\n#Crypto #MarketUpdate"
     },
     {
       "id": "news-1-aHR0cHM6Ly93",
@@ -27,7 +27,7 @@
         "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
       ],
       "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
-      "capturedAt": "2026-12-26T03:57:08.421Z",
+      "capturedAt": "2026-12-26T12:11:12.558Z",
       "text": "A crypto story to examine: Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
     },
     {
@@ -40,7 +40,7 @@
         "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
       ],
       "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
-      "capturedAt": "2026-12-26T03:57:08.421Z",
+      "capturedAt": "2026-12-26T12:11:12.558Z",
       "text": "A crypto story to examine: Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
     }
   ]

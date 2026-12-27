@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "dateDhaka": "2026-12-28",
+  "mode": "draft-only-human-review-required",
+  "disclaimer": "These are editorial starters, not verified facts or approved posts. Never publish without opening the original sources, checking all claims and adding original analysis.",
+  "drafts": [
+    {
+      "id": "market-bitcoin",
+      "type": "market_snapshot",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h"
+      ],
+      "sourceNotes": "CoinGecko public API snapshot only. Recheck the live price, percentage change, timestamp and methodology before publication.",
+      "capturedAt": "2026-12-27T21:43:46.685Z",
+      "text": "Market check: BTC was recorded at $49531 with a 24-hour change of 0.72062% (up) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-27T21:42:54.000Z\n\n#Crypto #MarketUpdate"
+    },
+    {
+      "id": "news-1-aHR0cHM6Ly93",
+      "type": "news_editorial_starter",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
+      ],
+      "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
+      "capturedAt": "2026-12-27T21:43:46.685Z",
+      "text": "A crypto story to examine: How to talk to journalists: State of Crypto\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
+    },
+    {
+      "id": "news-2-aHR0cHM6Ly93",
+      "type": "news_editorial_starter",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+      ],
+      "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
+      "capturedAt": "2026-12-27T21:43:46.685Z",
+      "text": "A crypto story to examine: Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+    }
+  ]
+}

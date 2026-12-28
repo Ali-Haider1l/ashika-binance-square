@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dateDhaka": "2026-12-28",
-  "capturedAt": "2026-12-27T21:43:46.685Z",
+  "capturedAt": "2026-12-28T04:00:12.990Z",
   "mode": "research-only-no-ai-no-publishing",
   "disclaimer": "Collected headlines and market snapshots are leads for human review, not verified facts or publish-ready copy. Open every source and independently verify material claims before drafting or publishing.",
   "feeds": [
@@ -37,77 +37,77 @@
         "symbol": "btc",
         "name": "Bitcoin",
         "rank": 1,
-        "priceUsd": 49531,
-        "marketCapUsd": 996754207575,
-        "volume24hUsd": 16058997494,
-        "change24hPct": 0.72062,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 48579,
+        "marketCapUsd": 977617815163,
+        "volume24hUsd": 19846221993,
+        "change24hPct": -1.40881,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "ethereum",
         "symbol": "eth",
         "name": "Ethereum",
         "rank": 2,
-        "priceUsd": 1582.98,
-        "marketCapUsd": 193649608961,
-        "volume24hUsd": 5301679684,
-        "change24hPct": 0.72715,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 1564.42,
+        "marketCapUsd": 191397325861,
+        "volume24hUsd": 6526358783,
+        "change24hPct": -0.90364,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "tether",
         "symbol": "usdt",
         "name": "Tether",
         "rank": 3,
-        "priceUsd": 0.99947,
-        "marketCapUsd": 169844128958,
-        "volume24hUsd": 22230456986,
-        "change24hPct": 0.01892,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 0.999363,
+        "marketCapUsd": 169819292612,
+        "volume24hUsd": 27449910667,
+        "change24hPct": 0.00479,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "usd-coin",
         "symbol": "usdc",
         "name": "USDC",
         "rank": 4,
-        "priceUsd": 0.999686,
-        "marketCapUsd": 69326056795,
-        "volume24hUsd": 5691624643,
-        "change24hPct": 0.00359,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 0.999676,
+        "marketCapUsd": 69354623421,
+        "volume24hUsd": 7633358016,
+        "change24hPct": -0.00431,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "binancecoin",
         "symbol": "bnb",
         "name": "BNB",
         "rank": 5,
-        "priceUsd": 466.55,
-        "marketCapUsd": 61349575072,
-        "volume24hUsd": 267275010,
-        "change24hPct": 0.32737,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 460.81,
+        "marketCapUsd": 60599847470,
+        "volume24hUsd": 309753266,
+        "change24hPct": -1.3295,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "ripple",
         "symbol": "xrp",
         "name": "XRP",
         "rank": 6,
-        "priceUsd": 0.797353,
-        "marketCapUsd": 50824259200,
-        "volume24hUsd": 622572345,
-        "change24hPct": -0.64085,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 0.782403,
+        "marketCapUsd": 49875511548,
+        "volume24hUsd": 755571313,
+        "change24hPct": -2.54493,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "solana",
         "symbol": "sol",
         "name": "Solana",
         "rank": 7,
-        "priceUsd": 60.21,
-        "marketCapUsd": 35922614553,
-        "volume24hUsd": 1150878181,
-        "change24hPct": 0.54906,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 59.38,
+        "marketCapUsd": 35430135298,
+        "volume24hUsd": 1410558066,
+        "change24hPct": -0.6857,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "figure-heloc",
@@ -125,121 +125,121 @@
         "symbol": "trx",
         "name": "TRON",
         "rank": 9,
-        "priceUsd": 0.286388,
-        "marketCapUsd": 27241262204,
-        "volume24hUsd": 133124323,
-        "change24hPct": 0.17464,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 0.285878,
+        "marketCapUsd": 27188539169,
+        "volume24hUsd": 150089533,
+        "change24hPct": -0.16723,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "hyperliquid",
         "symbol": "hype",
         "name": "Hyperliquid",
         "rank": 10,
-        "priceUsd": 69.78,
-        "marketCapUsd": 16399132283,
-        "volume24hUsd": 278404959,
-        "change24hPct": 0.44255,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 68.98,
+        "marketCapUsd": 16209744969,
+        "volume24hUsd": 348862446,
+        "change24hPct": -0.60302,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "zcash",
         "symbol": "zec",
         "name": "Zcash",
         "rank": 11,
-        "priceUsd": 802.66,
-        "marketCapUsd": 13723859752,
-        "volume24hUsd": 418212360,
-        "change24hPct": 0.08783,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 796.63,
+        "marketCapUsd": 13623046058,
+        "volume24hUsd": 489538089,
+        "change24hPct": -1.13706,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "leo-token",
         "symbol": "leo",
         "name": "LEO Token",
         "rank": 12,
-        "priceUsd": 8.95,
-        "marketCapUsd": 8232110523,
-        "volume24hUsd": 685390,
-        "change24hPct": 0.46002,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 8.99,
+        "marketCapUsd": 8271280957,
+        "volume24hUsd": 769471,
+        "change24hPct": 1.04815,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "usds",
         "symbol": "usds",
         "name": "USDS",
         "rank": 13,
-        "priceUsd": 0.999944,
-        "marketCapUsd": 7824746660,
-        "volume24hUsd": 61045213,
-        "change24hPct": 0.00644,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 0.999827,
+        "marketCapUsd": 7828377693,
+        "volume24hUsd": 84317201,
+        "change24hPct": 0.0109,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "dogecoin",
         "symbol": "doge",
         "name": "Dogecoin",
         "rank": 14,
-        "priceUsd": 0.04837389,
-        "marketCapUsd": 7603347852,
-        "volume24hUsd": 250607098,
-        "change24hPct": -1.10971,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 0.04774393,
+        "marketCapUsd": 7505563996,
+        "volume24hUsd": 313476283,
+        "change24hPct": -1.4726,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "monero",
         "symbol": "xmr",
         "name": "Monero",
         "rank": 15,
-        "priceUsd": 401.07,
-        "marketCapUsd": 7560622078,
-        "volume24hUsd": 43137088,
-        "change24hPct": 2.08811,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 388.68,
+        "marketCapUsd": 7326464588,
+        "volume24hUsd": 48569914,
+        "change24hPct": 0.19789,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
         "rank": 16,
-        "priceUsd": 7.79,
-        "marketCapUsd": 6057510014,
-        "volume24hUsd": 97364825,
-        "change24hPct": -0.13585,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 7.65,
+        "marketCapUsd": 5952213269,
+        "volume24hUsd": 115843582,
+        "change24hPct": -1.65837,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "whitebit",
         "symbol": "wbt",
         "name": "WhiteBIT Coin",
         "rank": 17,
-        "priceUsd": 50.56,
-        "marketCapUsd": 5991496696,
-        "volume24hUsd": 65399904,
-        "change24hPct": 0.70311,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 49.68,
+        "marketCapUsd": 5885207440,
+        "volume24hUsd": 81767413,
+        "change24hPct": -1.3562,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "ethena-usde",
         "symbol": "usde",
         "name": "Ethena USDe",
         "rank": 18,
-        "priceUsd": 0.99974,
-        "marketCapUsd": 4808629076,
-        "volume24hUsd": 15710574,
-        "change24hPct": 0.00907,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 0.999734,
+        "marketCapUsd": 4808432550,
+        "volume24hUsd": 16289071,
+        "change24hPct": -0.00691,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "cardano",
         "symbol": "ada",
         "name": "Cardano",
         "rank": 19,
-        "priceUsd": 0.124878,
-        "marketCapUsd": 4697925900,
-        "volume24hUsd": 180505812,
-        "change24hPct": -1.43343,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "priceUsd": 0.123502,
+        "marketCapUsd": 4646341342,
+        "volume24hUsd": 210610713,
+        "change24hPct": -2.36793,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       },
       {
         "id": "dai",
@@ -247,10 +247,10 @@
         "name": "Dai",
         "rank": 20,
         "priceUsd": 1,
-        "marketCapUsd": 4283458345,
-        "volume24hUsd": 61633825,
-        "change24hPct": 0.02277,
-        "observedAt": "2026-12-27T21:42:54.000Z"
+        "marketCapUsd": 4280747377,
+        "volume24hUsd": 98166469,
+        "change24hPct": -0.00058,
+        "observedAt": "2026-12-28T03:58:51.000Z"
       }
     ]
   },
@@ -362,6 +362,20 @@
     },
     {
       "source": "Cointelegraph",
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 03:28:24 +0000",
+      "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 01:41:23 +0000",
+      "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
+    },
+    {
+      "source": "Cointelegraph",
       "title": "The $10B question: Where is crypto safe after 2026?",
       "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Sun, 27 Dec 2026 18:00:00 +0000",
@@ -450,20 +464,6 @@
       "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Fri, 25 Dec 2026 01:49:00 +0000",
       "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 24 Dec 2026 18:00:00 +0000",
-      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 24 Dec 2026 17:31:54 +0000",
-      "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets."
     },
     {
       "source": "Bitcoin Magazine",

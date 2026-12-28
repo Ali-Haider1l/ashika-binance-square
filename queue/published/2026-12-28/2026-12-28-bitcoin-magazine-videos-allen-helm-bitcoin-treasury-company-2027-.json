@@ -1,0 +1,20 @@
+{
+  "type": "text",
+  "verified": true,
+  "verification": {
+    "method": "publisher_page_metadata_match",
+    "status": "source_attribution_verified",
+    "publisher": "Bitcoin Magazine",
+    "topic": "bitcoin",
+    "canonicalUrl": "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf",
+    "metadataTitleMatched": true,
+    "descriptionFetchedFromPublisherPage": true,
+    "verifiedAt": "2026-12-28T03:57:03.486Z",
+    "scope": "Confirms the named publisher page exists and its page title matches the feed headline. It does not independently prove the underlying event or claim."
+  },
+  "sources": [
+    "https://bitcoinmagazine.com/videos/allen-helm-bitcoin-treasury-company-2027-outlook-mstr-asst-mtplf"
+  ],
+  "factCheckNotes": "Automated source-attribution check: fetched the HTTPS article page from the publisher's allowlisted domain and confirmed its canonical URL, matching page title and publisher-provided description. This verifies what the publisher page says, not the underlying event independently.",
+  "text": "Bitcoin Magazine reports: Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF\n\nBitcoin for Corporations director of business development Allen Helm shares his 2027 outlook for Bitcoin treasury companies like Strategy, Strive and Metaplanet.\n\nThis is a source-attributed news brief, not independent confirmation of the reported event. I’ll be watching for primary-source details and further confirmation.\n\n#Crypto #CryptoNews #BinanceSquare"
+}

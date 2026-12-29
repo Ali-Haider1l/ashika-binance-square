@@ -1,0 +1,20 @@
+{
+  "type": "text",
+  "verified": true,
+  "verification": {
+    "method": "publisher_page_metadata_match",
+    "status": "source_attribution_verified",
+    "publisher": "Decrypt",
+    "topic": "exchanges",
+    "canonicalUrl": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+    "metadataTitleMatched": true,
+    "descriptionFetchedFromPublisherPage": true,
+    "verifiedAt": "2026-12-29T21:40:42.372Z",
+    "scope": "Confirms the named publisher page exists and its page title matches the feed headline. It does not independently prove the underlying event or claim."
+  },
+  "sources": [
+    "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+  ],
+  "factCheckNotes": "Automated source-attribution check: fetched the HTTPS article page from the publisher's allowlisted domain and confirmed its canonical URL, matching page title and publisher-provided description. This verifies what the publisher page says, not the underlying event independently.",
+  "text": "Decrypt reports: Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say - Decrypt\n\nAn analytics firm traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit.\n\nThis is a source-attributed news brief, not independent confirmation of the reported event. I’ll be watching for primary-source details and further confirmation.\n\n#Crypto #CryptoNews #BinanceSquare"
+}

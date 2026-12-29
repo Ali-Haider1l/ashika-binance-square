@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "dateDhaka": "2026-12-29",
+  "capturedAt": "2026-12-29T01:23:28.012Z",
+  "mode": "research-only-no-ai-no-publishing",
+  "disclaimer": "Collected headlines and market snapshots are leads for human review, not verified facts or publish-ready copy. Open every source and independently verify material claims before drafting or publishing.",
+  "feeds": [
+    {
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "ok": true,
+      "error": null,
+      "itemCount": 15
+    },
+    {
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/rss",
+      "ok": true,
+      "error": null,
+      "itemCount": 15
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/.rss/full/",
+      "ok": true,
+      "error": null,
+      "itemCount": 10
+    }
+  ],
+  "marketSnapshot": {
+    "provider": "CoinGecko public API",
+    "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h",
+    "ok": true,
+    "items": [
+      {
+        "id": "bitcoin",
+        "symbol": "btc",
+        "name": "Bitcoin",
+        "rank": 1,
+        "priceUsd": 49031,
+        "marketCapUsd": 986726881647,
+        "volume24hUsd": 23540816107,
+        "change24hPct": -0.11032,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "ethereum",
+        "symbol": "eth",
+        "name": "Ethereum",
+        "rank": 2,
+        "priceUsd": 1576.2,
+        "marketCapUsd": 192837942356,
+        "volume24hUsd": 7558171793,
+        "change24hPct": 0.24425,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "tether",
+        "symbol": "usdt",
+        "name": "Tether",
+        "rank": 3,
+        "priceUsd": 0.999203,
+        "marketCapUsd": 169205160682,
+        "volume24hUsd": 35180048123,
+        "change24hPct": -0.03694,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "usd-coin",
+        "symbol": "usdc",
+        "name": "USDC",
+        "rank": 4,
+        "priceUsd": 0.999731,
+        "marketCapUsd": 69208056069,
+        "volume24hUsd": 11460321650,
+        "change24hPct": -0.00134,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "binancecoin",
+        "symbol": "bnb",
+        "name": "BNB",
+        "rank": 5,
+        "priceUsd": 462.19,
+        "marketCapUsd": 60781104536,
+        "volume24hUsd": 336760215,
+        "change24hPct": -0.36153,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "ripple",
+        "symbol": "xrp",
+        "name": "XRP",
+        "rank": 6,
+        "priceUsd": 0.770444,
+        "marketCapUsd": 49113213789,
+        "volume24hUsd": 1042392848,
+        "change24hPct": -2.13777,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "solana",
+        "symbol": "sol",
+        "name": "Solana",
+        "rank": 7,
+        "priceUsd": 60.01,
+        "marketCapUsd": 35812299085,
+        "volume24hUsd": 1563132944,
+        "change24hPct": 0.53012,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "figure-heloc",
+        "symbol": "figr_heloc",
+        "name": "Figure Heloc",
+        "rank": 8,
+        "priceUsd": 1.011,
+        "marketCapUsd": 29157307748,
+        "volume24hUsd": 31236956,
+        "change24hPct": null,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "tron",
+        "symbol": "trx",
+        "name": "TRON",
+        "rank": 9,
+        "priceUsd": 0.284469,
+        "marketCapUsd": 27055523121,
+        "volume24hUsd": 244637232,
+        "change24hPct": -0.5866,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "hyperliquid",
+        "symbol": "hype",
+        "name": "Hyperliquid",
+        "rank": 10,
+        "priceUsd": 69.32,
+        "marketCapUsd": 16287158863,
+        "volume24hUsd": 476058879,
+        "change24hPct": 0.12598,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "zcash",
+        "symbol": "zec",
+        "name": "Zcash",
+        "rank": 11,
+        "priceUsd": 814.98,
+        "marketCapUsd": 13936848962,
+        "volume24hUsd": 530181580,
+        "change24hPct": 2.80843,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "leo-token",
+        "symbol": "leo",
+        "name": "LEO Token",
+        "rank": 12,
+        "priceUsd": 8.94,
+        "marketCapUsd": 8224987345,
+        "volume24hUsd": 1001956,
+        "change24hPct": 0.37059,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "usds",
+        "symbol": "usds",
+        "name": "USDS",
+        "rank": 13,
+        "priceUsd": 0.999969,
+        "marketCapUsd": 7835576846,
+        "volume24hUsd": 208376828,
+        "change24hPct": -0.00466,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "dogecoin",
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "rank": 14,
+        "priceUsd": 0.04734805,
+        "marketCapUsd": 7443329629,
+        "volume24hUsd": 330362299,
+        "change24hPct": -1.61345,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "monero",
+        "symbol": "xmr",
+        "name": "Monero",
+        "rank": 15,
+        "priceUsd": 393.68,
+        "marketCapUsd": 7420863901,
+        "volume24hUsd": 57073253,
+        "change24hPct": -1.26936,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "whitebit",
+        "symbol": "wbt",
+        "name": "WhiteBIT Coin",
+        "rank": 16,
+        "priceUsd": 50.1,
+        "marketCapUsd": 5935347616,
+        "volume24hUsd": 94149983,
+        "change24hPct": -0.02177,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "chainlink",
+        "symbol": "link",
+        "name": "Chainlink",
+        "rank": 17,
+        "priceUsd": 7.56,
+        "marketCapUsd": 5883436833,
+        "volume24hUsd": 133214526,
+        "change24hPct": -1.55983,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "ethena-usde",
+        "symbol": "usde",
+        "name": "Ethena USDe",
+        "rank": 18,
+        "priceUsd": 0.999511,
+        "marketCapUsd": 4807358559,
+        "volume24hUsd": 27794658,
+        "change24hPct": -0.03479,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "cardano",
+        "symbol": "ada",
+        "name": "Cardano",
+        "rank": 19,
+        "priceUsd": 0.123582,
+        "marketCapUsd": 4649338431,
+        "volume24hUsd": 216218698,
+        "change24hPct": -0.22738,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      },
+      {
+        "id": "dai",
+        "symbol": "dai",
+        "name": "Dai",
+        "rank": 20,
+        "priceUsd": 1,
+        "marketCapUsd": 4277858644,
+        "volume24hUsd": 184084495,
+        "change24hPct": 0.0223,
+        "observedAt": "2026-12-29T01:21:52.000Z"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "source": "CoinDesk",
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "publishedAt": "Mon, 28 Dec 2026 20:34:24 +0000",
+      "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
+      "publishedAt": "Mon, 28 Dec 2026 10:20:49 +0000",
+      "summary": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
+      "publishedAt": "Mon, 28 Dec 2026 08:35:30 +0000",
+      "summary": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
+      "publishedAt": "Mon, 28 Dec 2026 07:54:30 +0000",
+      "summary": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
+      "publishedAt": "Mon, 28 Dec 2026 07:07:51 +0000",
+      "summary": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+      "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
+      "publishedAt": "Mon, 28 Dec 2026 05:31:28 +0000",
+      "summary": "Years of big XRP rallies have all run into the same old wall on the annual price chart."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
+      "publishedAt": "Mon, 28 Dec 2026 05:08:50 +0000",
+      "summary": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+      "publishedAt": "Mon, 28 Dec 2026 04:04:25 +0000",
+      "summary": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "How to talk to journalists: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "publishedAt": "Sun, 27 Dec 2026 19:30:00 +0000",
+      "summary": "Happy holidays! Let's do some media training."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 +0000",
+      "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "publishedAt": "Sat, 26 Dec 2026 12:30:00 +0000",
+      "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "publishedAt": "Sat, 26 Dec 2026 02:00:00 +0000",
+      "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "publishedAt": "Fri, 25 Dec 2026 17:00:00 +0000",
+      "summary": "Venice says it has passed 6 million registered users and is buying its own chips to run more AI models itself. Today, who can see a user’s request depends on which model they choose."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "publishedAt": "Fri, 25 Dec 2026 15:00:00 +0000",
+      "summary": "Value no longer means just protecting private and public wealth and well-being from inflation, but also preserving privacy and ensuring security from cyber risks."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "publishedAt": "Fri, 25 Dec 2026 14:24:30 +0000",
+      "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 29 Dec 2026 00:20:45 +0000",
+      "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 21:59:07 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 21:14:45 +0000",
+      "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 20:56:12 +0000",
+      "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 19:40:06 +0000",
+      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 19:17:10 +0000",
+      "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 16:43:29 +0000",
+      "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 14:17:03 +0000",
+      "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Vietnam grants first crypto exchange license to SCEX",
+      "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 13:48:41 +0000",
+      "summary": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 13:02:24 +0000",
+      "summary": "Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+      "url": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 12:16:09 +0000",
+      "summary": "eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Can crypto self-custody survive the next decade?",
+      "url": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 12:00:00 +0000",
+      "summary": "After a turbulent year for crypto self-custody, experts see a need for stronger hardware wallet security and less reliance on traditional recovery phrases."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+      "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 11:56:31 +0000",
+      "summary": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+      "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 11:39:47 +0000",
+      "summary": "Nomura plans to continue expanding its digital asset business despite selling Laser Digital, which incurred trading losses in late 2025."
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 28 Dec 2026 10:36:35 +0000",
+      "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-mining-difficulty-falls-5-94-to",
+      "publishedAt": "Mon, 28 Dec 2026 17:36:00 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record Bitcoin’s mining difficulty fell 5.94% to 126.67 trillion on Sunday, leaving it 14.6% below its 2025 close with one adjustment left before the year ends in January. This post Bitcoin Mining Difficulty Falls 5.94% to 126.67 Trillion, Locking In Its First Annual Decline on Record first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin",
+      "url": "https://bitcoinmagazine.com/videos/todd-ault-the-quantum-scare-is-a-hit-job-on-bitcoin",
+      "publishedAt": "Mon, 28 Dec 2026 17:30:23 +0000",
+      "summary": "&#9654; Bitcoin Magazine Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin Hyperscale Data founder and co-executive chairman Todd Ault says the quantum scare is an effort to discredit Bitcoin, an innovation the government can't control. This post Todd Ault: The Quantum Scare Is a “Hit Job” on Bitcoin first appeared on Bitcoin Magazine and is written by Patrick Green ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders",
+      "url": "https://bitcoinmagazine.com/print/the-global-issue-the-trust-protocol-how-kibera-is-building-a-bitcoin-economy-meant-to-outlive-its-founders",
+      "publishedAt": "Mon, 28 Dec 2026 16:57:19 +0000",
+      "summary": "Bitcoin Magazine The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders From The Global Issue: Inside Soweto West, Kibera, where a decade-old trust network — not a killer app — made a Bitcoin circular economy survive. This post The Global Issue: The Trust Protocol, How Kibera Is Building a Bitcoin Economy Meant to Outlive Its Founders first appeared on Bitcoin Magazine and is written by Ronnie Mdawida ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+      "url": "https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+      "publishedAt": "Mon, 28 Dec 2026 16:03:41 +0000",
+      "summary": "Bitcoin Magazine Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals Coinbase said a deposit processing bug let attackers take “a small amount” of its corporate cash on Christmas Day, while on-chain trackers counted $80 million to $86 million in withdrawals. This post Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-buys-94-bitcoin-at-48344",
+      "publishedAt": "Mon, 28 Dec 2026 14:57:58 +0000",
+      "summary": "Bitcoin Magazine Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC Strive bought 94 bitcoin at an average of $48,344 between Dec. 19 and Dec. 24, lifting its holdings to 44,444 BTC, and sold $26.7 million of Class A stock. This post Strive (ASST) Buys 94 Bitcoin at $48,344, Lifting Holdings to 44,444 BTC first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+      "publishedAt": "Mon, 28 Dec 2026 14:26:30 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000 The bitcoin price fell to $47,646.46 early Monday after a U.S. strike on Cuba and tighter U.S. chip export limits on China, surrendering a Christmas Day climb to $50,681.33. This post Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000 first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases",
+      "publishedAt": "Mon, 28 Dec 2026 14:04:14 +0000",
+      "summary": "Bitcoin Magazine Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock Strategy (MSTR), the largest corporate holder of bitcoin, bought no bitcoin between Dec. 21 and Dec. 27 and spent $242.6 million buying back shares of its STRC preferred stock, the company said in a&#160;Form 8-K&#160;filed Monday, ending three straight weeks of purchases that had lifted its holdings to 855,000 BTC. The filing lists no bitcoin [&#8230;] This post Strategy (MSTR) Pauses Bitcoin Purchases, Spends $242.6 Million Buying Back STRC Preferred Stock first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Mark Valek: The Sovereign Debt Crisis Is Just Beginning",
+      "url": "https://bitcoinmagazine.com/videos/mark-valek-the-sovereign-debt-crisis-is-just-beginning",
+      "publishedAt": "Sun, 27 Dec 2026 15:00:07 +0000",
+      "summary": "&#9654; Bitcoin Magazine Mark Valek: The Sovereign Debt Crisis Is Just Beginning Mark Valek, partner at Incrementum and co-author of the In Gold We Trust report, explains why the sovereign debt crisis is still in its early stages. This post Mark Valek: The Sovereign Debt Crisis Is Just Beginning first appeared on Bitcoin Magazine and is written by Mark Mason ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "Bitcoin: The Fed Stole Christmas",
+      "url": "https://bitcoinmagazine.com/videos/bitcoin-the-fed-stole-christmas",
+      "publishedAt": "Fri, 25 Dec 2026 14:00:05 +0000",
+      "summary": "&#9654; Bitcoin Magazine Bitcoin: The Fed Stole Christmas BMTV's Sean Hagan marks the Federal Reserve's 113th birthday by making the case that the Fed stole Christmas. This post Bitcoin: The Fed Stole Christmas first appeared on Bitcoin Magazine and is written by Patrick Green ."
+    },
+    {
+      "source": "Bitcoin Magazine",
+      "title": "How to Talk Bitcoin to Your Relatives Over the Holidays",
+      "url": "https://bitcoinmagazine.com/videos/how-to-talk-bitcoin-to-your-relatives-over-the-holidays",
+      "publishedAt": "Thu, 24 Dec 2026 19:30:24 +0000",
+      "summary": "&#9654; Bitcoin Magazine How to Talk Bitcoin to Your Relatives Over the Holidays Grace Remington and Sean Hagan bring you BMTV's survival guide for the only Bitcoiner at the Christmas dinner table. This post How to Talk Bitcoin to Your Relatives Over the Holidays first appeared on Bitcoin Magazine and is written by Patrick Green ."
+    }
+  ]
+}

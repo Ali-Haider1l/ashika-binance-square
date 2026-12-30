@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dateDhaka": "2026-12-30",
-  "capturedAt": "2026-12-30T04:19:48.004Z",
+  "capturedAt": "2026-12-30T13:28:22.109Z",
   "mode": "research-only-no-ai-no-publishing",
   "disclaimer": "Collected headlines and market snapshots are leads for human review, not verified facts or publish-ready copy. Open every source and independently verify material claims before drafting or publishing.",
   "feeds": [
@@ -37,77 +37,77 @@
         "symbol": "btc",
         "name": "Bitcoin",
         "rank": 1,
-        "priceUsd": 47903,
-        "marketCapUsd": 964023158988,
-        "volume24hUsd": 20315937007,
-        "change24hPct": -2.64039,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 48515,
+        "marketCapUsd": 976330669243,
+        "volume24hUsd": 22503300938,
+        "change24hPct": 0.68208,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "ethereum",
         "symbol": "eth",
         "name": "Ethereum",
         "rank": 2,
-        "priceUsd": 1539.48,
-        "marketCapUsd": 188355517484,
-        "volume24hUsd": 6511419429,
-        "change24hPct": -2.66594,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 1572.51,
+        "marketCapUsd": 192402888203,
+        "volume24hUsd": 7704584788,
+        "change24hPct": 1.65131,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "tether",
         "symbol": "usdt",
         "name": "Tether",
         "rank": 3,
-        "priceUsd": 0.999252,
-        "marketCapUsd": 169239645658,
-        "volume24hUsd": 31489986220,
-        "change24hPct": 0.01176,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.999166,
+        "marketCapUsd": 169225581287,
+        "volume24hUsd": 34410527572,
+        "change24hPct": -0.00779,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "usd-coin",
         "symbol": "usdc",
         "name": "USDC",
         "rank": 4,
-        "priceUsd": 0.999701,
-        "marketCapUsd": 69073884938,
-        "volume24hUsd": 10221609758,
-        "change24hPct": 0.00176,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.999628,
+        "marketCapUsd": 69075036342,
+        "volume24hUsd": 11608067803,
+        "change24hPct": -0.00567,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "binancecoin",
         "symbol": "bnb",
         "name": "BNB",
         "rank": 5,
-        "priceUsd": 454.27,
-        "marketCapUsd": 59740001033,
-        "volume24hUsd": 321403291,
-        "change24hPct": -2.08679,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 459.41,
+        "marketCapUsd": 60416665157,
+        "volume24hUsd": 358374833,
+        "change24hPct": 0.05801,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "ripple",
         "symbol": "xrp",
         "name": "XRP",
         "rank": 6,
-        "priceUsd": 0.747017,
-        "marketCapUsd": 47619783103,
-        "volume24hUsd": 888607638,
-        "change24hPct": -3.36704,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.753156,
+        "marketCapUsd": 48007265878,
+        "volume24hUsd": 868381298,
+        "change24hPct": 0.12784,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "solana",
         "symbol": "sol",
         "name": "Solana",
         "rank": 7,
-        "priceUsd": 59.06,
-        "marketCapUsd": 35249059852,
-        "volume24hUsd": 1262808616,
-        "change24hPct": -1.88157,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 60.18,
+        "marketCapUsd": 35922522885,
+        "volume24hUsd": 1466447925,
+        "change24hPct": 1.14267,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "figure-heloc",
@@ -115,146 +115,209 @@
         "name": "Figure Heloc",
         "rank": 8,
         "priceUsd": 1.035,
-        "marketCapUsd": 29939300207,
-        "volume24hUsd": 77943445,
-        "change24hPct": 2.37401,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "marketCapUsd": 29940065691,
+        "volume24hUsd": 77945824,
+        "change24hPct": 2.38755,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "tron",
         "symbol": "trx",
         "name": "TRON",
         "rank": 9,
-        "priceUsd": 0.285683,
-        "marketCapUsd": 27171047151,
-        "volume24hUsd": 213012584,
-        "change24hPct": 0.07512,
-        "observedAt": "2026-12-30T04:18:53.000Z"
-      },
-      {
-        "id": "hyperliquid",
-        "symbol": "hype",
-        "name": "Hyperliquid",
-        "rank": 10,
-        "priceUsd": 64.85,
-        "marketCapUsd": 15232167605,
-        "volume24hUsd": 879072653,
-        "change24hPct": -6.23922,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.285906,
+        "marketCapUsd": 27191884806,
+        "volume24hUsd": 201008925,
+        "change24hPct": -0.04785,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "zcash",
         "symbol": "zec",
         "name": "Zcash",
+        "rank": 10,
+        "priceUsd": 952.26,
+        "marketCapUsd": 16286434387,
+        "volume24hUsd": 1310971290,
+        "change24hPct": 15.90108,
+        "observedAt": "2026-12-30T13:26:53.000Z"
+      },
+      {
+        "id": "hyperliquid",
+        "symbol": "hype",
+        "name": "Hyperliquid",
         "rank": 11,
-        "priceUsd": 870.09,
-        "marketCapUsd": 14879250883,
-        "volume24hUsd": 870282987,
-        "change24hPct": 5.1769,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 65.43,
+        "marketCapUsd": 15366912652,
+        "volume24hUsd": 1070982210,
+        "change24hPct": -3.15311,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "leo-token",
         "symbol": "leo",
         "name": "LEO Token",
         "rank": 12,
-        "priceUsd": 8.98,
-        "marketCapUsd": 8257772426,
-        "volume24hUsd": 977490,
-        "change24hPct": -0.12953,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 8.99,
+        "marketCapUsd": 8267864614,
+        "volume24hUsd": 1012663,
+        "change24hPct": 0.21972,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "usds",
         "symbol": "usds",
         "name": "USDS",
         "rank": 13,
-        "priceUsd": 0.999977,
-        "marketCapUsd": 7814380812,
-        "volume24hUsd": 182070529,
-        "change24hPct": 0.0012,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.999945,
+        "marketCapUsd": 7815536894,
+        "volume24hUsd": 186081116,
+        "change24hPct": -0.00194,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "monero",
         "symbol": "xmr",
         "name": "Monero",
         "rank": 14,
-        "priceUsd": 395.58,
-        "marketCapUsd": 7456966477,
-        "volume24hUsd": 41899399,
-        "change24hPct": 1.10651,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 397.66,
+        "marketCapUsd": 7495128519,
+        "volume24hUsd": 44185657,
+        "change24hPct": 1.5496,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "dogecoin",
         "symbol": "doge",
         "name": "Dogecoin",
         "rank": 15,
-        "priceUsd": 0.04586383,
-        "marketCapUsd": 7210003593,
-        "volume24hUsd": 329744648,
-        "change24hPct": -3.86193,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.04673636,
+        "marketCapUsd": 7346518074,
+        "volume24hUsd": 340357023,
+        "change24hPct": 1.0272,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "whitebit",
         "symbol": "wbt",
         "name": "WhiteBIT Coin",
         "rank": 16,
-        "priceUsd": 48.95,
-        "marketCapUsd": 5799026171,
-        "volume24hUsd": 90303376,
-        "change24hPct": -2.59257,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 49.68,
+        "marketCapUsd": 5883530292,
+        "volume24hUsd": 89548822,
+        "change24hPct": 0.82751,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
         "rank": 17,
-        "priceUsd": 7.36,
-        "marketCapUsd": 5725909891,
-        "volume24hUsd": 134101301,
-        "change24hPct": -4.85213,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 7.5,
+        "marketCapUsd": 5838707286,
+        "volume24hUsd": 146051691,
+        "change24hPct": -0.39903,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "ethena-usde",
         "symbol": "usde",
         "name": "Ethena USDe",
         "rank": 18,
-        "priceUsd": 0.999516,
-        "marketCapUsd": 4807384423,
-        "volume24hUsd": 36847211,
-        "change24hPct": 0.00822,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.999566,
+        "marketCapUsd": 4807662626,
+        "volume24hUsd": 38771524,
+        "change24hPct": 0.01646,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "cardano",
         "symbol": "ada",
         "name": "Cardano",
         "rank": 19,
-        "priceUsd": 0.121955,
-        "marketCapUsd": 4588110863,
-        "volume24hUsd": 227114052,
-        "change24hPct": -2.78896,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.124844,
+        "marketCapUsd": 4696789543,
+        "volume24hUsd": 223838649,
+        "change24hPct": 1.17496,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       },
       {
         "id": "dai",
         "symbol": "dai",
         "name": "Dai",
         "rank": 20,
-        "priceUsd": 1,
-        "marketCapUsd": 4273507302,
-        "volume24hUsd": 168738257,
-        "change24hPct": 0.02292,
-        "observedAt": "2026-12-30T04:18:53.000Z"
+        "priceUsd": 0.99994,
+        "marketCapUsd": 4273461382,
+        "volume24hUsd": 171049338,
+        "change24hPct": -0.01227,
+        "observedAt": "2026-12-30T13:26:53.000Z"
       }
     ]
   },
   "articles": [
+    {
+      "source": "CoinDesk",
+      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+      "publishedAt": "Wed, 30 Dec 2026 13:01:01 +0000",
+      "summary": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+      "publishedAt": "Wed, 30 Dec 2026 11:55:26 +0000",
+      "summary": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+      "publishedAt": "Wed, 30 Dec 2026 10:15:47 +0000",
+      "summary": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+      "url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+      "publishedAt": "Wed, 30 Dec 2026 10:14:59 +0000",
+      "summary": "The AI platform uses part of its sales to buy and destroy VVV, and plans to halve the number of new tokens it creates annually, with cuts starting Jan. 5."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+      "url": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
+      "publishedAt": "Wed, 30 Dec 2026 09:18:02 +0000",
+      "summary": "A contributor has asked the XRP Ledger Foundation's board to review a core validator over his ties to xrp.cafe and First Ledger."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+      "publishedAt": "Wed, 30 Dec 2026 06:01:00 +0000",
+      "summary": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+      "publishedAt": "Wed, 30 Dec 2026 05:47:16 +0000",
+      "summary": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+      "publishedAt": "Wed, 30 Dec 2026 05:04:37 +0000",
+      "summary": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund."
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+      "publishedAt": "Wed, 30 Dec 2026 04:50:01 +0000",
+      "summary": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%."
+    },
     {
       "source": "CoinDesk",
       "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
@@ -298,67 +361,67 @@
       "summary": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001."
     },
     {
-      "source": "CoinDesk",
-      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-      "publishedAt": "Tue, 29 Dec 2026 05:10:02 +0000",
-      "summary": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%."
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 13:20:30 +0000",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
-      "source": "CoinDesk",
-      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
-      "publishedAt": "Tue, 29 Dec 2026 04:52:00 +0000",
-      "summary": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions."
+      "source": "Cointelegraph",
+      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+      "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 13:07:52 +0000",
+      "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi."
     },
     {
-      "source": "CoinDesk",
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-      "publishedAt": "Mon, 28 Dec 2026 20:34:24 +0000",
-      "summary": "The agency's proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said."
+      "source": "Cointelegraph",
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 13:03:00 +0000",
+      "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down"
     },
     {
-      "source": "CoinDesk",
-      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-      "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-      "publishedAt": "Mon, 28 Dec 2026 10:20:49 +0000",
-      "summary": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards."
+      "source": "Cointelegraph",
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 11:44:23 +0000",
+      "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto."
     },
     {
-      "source": "CoinDesk",
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-      "publishedAt": "Mon, 28 Dec 2026 08:35:30 +0000",
-      "summary": "Mt. Gox transfers $1.66 billion in bitcoin from dormant wallets, leaving just $1.4 million as creditor repayments drag on more than a decade after the 2014 hack."
+      "source": "Cointelegraph",
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 11:00:00 +0000",
+      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027."
     },
     {
-      "source": "CoinDesk",
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "publishedAt": "Mon, 28 Dec 2026 07:54:30 +0000",
-      "summary": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba."
+      "source": "Cointelegraph",
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 10:25:56 +0000",
+      "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode."
     },
     {
-      "source": "CoinDesk",
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "publishedAt": "Mon, 28 Dec 2026 07:07:51 +0000",
-      "summary": "Trump called the U.S. central bank \"most dangerous enemy,\" and that's the same institution early bitcoiners set out to fight."
+      "source": "Cointelegraph",
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 10:01:06 +0000",
+      "summary": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%."
     },
     {
-      "source": "CoinDesk",
-      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-      "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-      "publishedAt": "Mon, 28 Dec 2026 05:31:28 +0000",
-      "summary": "Years of big XRP rallies have all run into the same old wall on the annual price chart."
+      "source": "Cointelegraph",
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 08:09:35 +0000",
+      "summary": "EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals."
     },
     {
-      "source": "CoinDesk",
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-      "publishedAt": "Mon, 28 Dec 2026 05:08:50 +0000",
-      "summary": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban."
+      "source": "Cointelegraph",
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "url": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 30 Dec 2026 07:44:17 +0000",
+      "summary": "The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance."
     },
     {
       "source": "Cointelegraph",
@@ -383,13 +446,6 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 22:19:46 +0000",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
-    {
-      "source": "Cointelegraph",
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Tue, 29 Dec 2026 22:12:43 +0000",
@@ -408,62 +464,6 @@
       "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Tue, 29 Dec 2026 21:59:45 +0000",
       "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 21:25:13 +0000",
-      "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 20:35:54 +0000",
-      "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 19:07:10 +0000",
-      "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 17:41:49 +0000",
-      "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 16:52:31 +0000",
-      "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 13:46:45 +0000",
-      "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin."
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-      "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 29 Dec 2026 12:51:46 +0000",
-      "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading."
     },
     {
       "source": "Bitcoin Magazine",

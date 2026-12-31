@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "dateDhaka": "2027-01-01",
+  "mode": "draft-only-human-review-required",
+  "disclaimer": "These are editorial starters, not verified facts or approved posts. Never publish without opening the original sources, checking all claims and adding original analysis.",
+  "drafts": [
+    {
+      "id": "market-bitcoin",
+      "type": "market_snapshot",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h"
+      ],
+      "sourceNotes": "CoinGecko public API snapshot only. Recheck the live price, percentage change, timestamp and methodology before publication.",
+      "capturedAt": "2026-12-31T22:59:09.509Z",
+      "text": "Market check: BTC was recorded at $49577 with a 24-hour change of -0.00019% (down) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-31T22:57:39.000Z\n\n#Crypto #MarketUpdate"
+    },
+    {
+      "id": "news-1-aHR0cHM6Ly93",
+      "type": "news_editorial_starter",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+      ],
+      "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
+      "capturedAt": "2026-12-31T22:59:09.509Z",
+      "text": "A crypto story to examine: 'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+    },
+    {
+      "id": "news-2-aHR0cHM6Ly93",
+      "type": "news_editorial_starter",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing"
+      ],
+      "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
+      "capturedAt": "2026-12-31T22:59:09.509Z",
+      "text": "A crypto story to examine: Crypto for Advisors: Crypto is about to get boring, and that's a good thing\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing"
+    }
+  ]
+}

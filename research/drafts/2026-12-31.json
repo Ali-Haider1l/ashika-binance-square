@@ -14,8 +14,8 @@
         "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h"
       ],
       "sourceNotes": "CoinGecko public API snapshot only. Recheck the live price, percentage change, timestamp and methodology before publication.",
-      "capturedAt": "2026-12-31T04:30:47.934Z",
-      "text": "Market check: BTC was recorded at $51107 with a 24-hour change of 6.58913% (up) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-31T04:29:54.000Z\n\n#Crypto #MarketUpdate"
+      "capturedAt": "2026-12-31T13:42:39.810Z",
+      "text": "Market check: BTC was recorded at $50814 with a 24-hour change of 4.53388% (up) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2026-12-31T13:41:47.000Z\n\n#Crypto #MarketUpdate"
     },
     {
       "id": "news-1-aHR0cHM6Ly93",
@@ -24,11 +24,11 @@
       "verified": false,
       "publishable": false,
       "sources": [
-        "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+        "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
       ],
       "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
-      "capturedAt": "2026-12-31T04:30:47.934Z",
-      "text": "A crypto story to examine: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+      "capturedAt": "2026-12-31T13:42:39.810Z",
+      "text": "A crypto story to examine: U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
     },
     {
       "id": "news-2-aHR0cHM6Ly93",
@@ -37,11 +37,11 @@
       "verified": false,
       "publishable": false,
       "sources": [
-        "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+        "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
       ],
       "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
-      "capturedAt": "2026-12-31T04:30:47.934Z",
-      "text": "A crypto story to examine: FOMC minutes show Fed going full hawk; Nasdaq sinks to session low\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+      "capturedAt": "2026-12-31T13:42:39.810Z",
+      "text": "A crypto story to examine: Bitcoin jumps above $51,000, and ZEC and DASH steal the show\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
     }
   ]
 }

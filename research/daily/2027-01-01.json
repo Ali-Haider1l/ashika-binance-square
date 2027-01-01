@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dateDhaka": "2027-01-01",
-  "capturedAt": "2026-12-31T22:59:09.509Z",
+  "capturedAt": "2027-01-01T04:46:34.779Z",
   "mode": "research-only-no-ai-no-publishing",
   "disclaimer": "Collected headlines and market snapshots are leads for human review, not verified facts or publish-ready copy. Open every source and independently verify material claims before drafting or publishing.",
   "feeds": [
@@ -37,132 +37,132 @@
         "symbol": "btc",
         "name": "Bitcoin",
         "rank": 1,
-        "priceUsd": 49577,
-        "marketCapUsd": 997700010456,
-        "volume24hUsd": 31529347098,
-        "change24hPct": -0.00019,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 49107,
+        "marketCapUsd": 988246340717,
+        "volume24hUsd": 25711495369,
+        "change24hPct": -4.03879,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "ethereum",
         "symbol": "eth",
         "name": "Ethereum",
         "rank": 2,
-        "priceUsd": 1606.7,
-        "marketCapUsd": 196583697695,
-        "volume24hUsd": 10453571423,
-        "change24hPct": 1.74576,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 1588.1,
+        "marketCapUsd": 194312331529,
+        "volume24hUsd": 8281874785,
+        "change24hPct": -3.41241,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "tether",
         "symbol": "usdt",
         "name": "Tether",
         "rank": 3,
-        "priceUsd": 0.999006,
-        "marketCapUsd": 169302242001,
-        "volume24hUsd": 45131041381,
-        "change24hPct": -0.02158,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 0.999035,
+        "marketCapUsd": 169110656371,
+        "volume24hUsd": 37166422480,
+        "change24hPct": -0.01301,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "usd-coin",
         "symbol": "usdc",
         "name": "USDC",
         "rank": 4,
-        "priceUsd": 0.999673,
-        "marketCapUsd": 68797654860,
-        "volume24hUsd": 13362293901,
-        "change24hPct": -0.00226,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 0.999724,
+        "marketCapUsd": 68851615031,
+        "volume24hUsd": 11357832006,
+        "change24hPct": 0.00674,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "binancecoin",
         "symbol": "bnb",
         "name": "BNB",
         "rank": 5,
-        "priceUsd": 464.3,
-        "marketCapUsd": 61059570228,
-        "volume24hUsd": 650499701,
-        "change24hPct": 0.71478,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 463.7,
+        "marketCapUsd": 60980395725,
+        "volume24hUsd": 522910257,
+        "change24hPct": -2.52998,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "ripple",
         "symbol": "xrp",
         "name": "XRP",
         "rank": 6,
-        "priceUsd": 0.742099,
-        "marketCapUsd": 47306307000,
-        "volume24hUsd": 1328424754,
-        "change24hPct": -1.46929,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 0.738909,
+        "marketCapUsd": 47102939131,
+        "volume24hUsd": 1110091247,
+        "change24hPct": -3.78202,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "solana",
         "symbol": "sol",
         "name": "Solana",
         "rank": 7,
-        "priceUsd": 60.16,
-        "marketCapUsd": 35911366686,
-        "volume24hUsd": 3231760791,
-        "change24hPct": 0.58974,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 59.83,
+        "marketCapUsd": 35714822736,
+        "volume24hUsd": 2713178007,
+        "change24hPct": -2.154,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "figure-heloc",
         "symbol": "figr_heloc",
         "name": "Figure Heloc",
         "rank": 8,
-        "priceUsd": 1.028,
-        "marketCapUsd": 29707474085,
-        "volume24hUsd": 715154391,
-        "change24hPct": -0.39901,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 1.04,
+        "marketCapUsd": 30041284620,
+        "volume24hUsd": 84312552,
+        "change24hPct": 1.25615,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "tron",
         "symbol": "trx",
         "name": "TRON",
         "rank": 9,
-        "priceUsd": 0.286071,
-        "marketCapUsd": 27208003499,
-        "volume24hUsd": 212515353,
-        "change24hPct": -0.07901,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 0.285984,
+        "marketCapUsd": 27199668397,
+        "volume24hUsd": 189552491,
+        "change24hPct": -0.11623,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "zcash",
         "symbol": "zec",
         "name": "Zcash",
         "rank": 10,
-        "priceUsd": 1021.53,
-        "marketCapUsd": 17468844078,
-        "volume24hUsd": 1201317258,
-        "change24hPct": 4.52007,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 1007.74,
+        "marketCapUsd": 17233026098,
+        "volume24hUsd": 1103414273,
+        "change24hPct": 0.90808,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "hyperliquid",
         "symbol": "hype",
         "name": "Hyperliquid",
         "rank": 11,
-        "priceUsd": 70.4,
-        "marketCapUsd": 16532096296,
-        "volume24hUsd": 1072778194,
-        "change24hPct": 7.18864,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 70.33,
+        "marketCapUsd": 16511203517,
+        "volume24hUsd": 882749641,
+        "change24hPct": 1.39543,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "leo-token",
         "symbol": "leo",
         "name": "LEO Token",
         "rank": 12,
-        "priceUsd": 9.1,
-        "marketCapUsd": 8366412702,
-        "volume24hUsd": 1165684,
-        "change24hPct": 1.23238,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 9.07,
+        "marketCapUsd": 8342650078,
+        "volume24hUsd": 1020292,
+        "change24hPct": -0.04368,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "usds",
@@ -170,76 +170,76 @@
         "name": "USDS",
         "rank": 13,
         "priceUsd": 1,
-        "marketCapUsd": 7816046017,
-        "volume24hUsd": 169275663,
-        "change24hPct": 0.00612,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "marketCapUsd": 7816273760,
+        "volume24hUsd": 180765477,
+        "change24hPct": 0.0015,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "monero",
         "symbol": "xmr",
         "name": "Monero",
         "rank": 14,
-        "priceUsd": 398.36,
-        "marketCapUsd": 7509562874,
-        "volume24hUsd": 44539848,
-        "change24hPct": 2.28651,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 398.83,
+        "marketCapUsd": 7518483954,
+        "volume24hUsd": 40864284,
+        "change24hPct": 0.85509,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "dogecoin",
         "symbol": "doge",
         "name": "Dogecoin",
         "rank": 15,
-        "priceUsd": 0.04641465,
-        "marketCapUsd": 7296595112,
-        "volume24hUsd": 369164112,
-        "change24hPct": -0.36184,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 0.04594171,
+        "marketCapUsd": 7222247242,
+        "volume24hUsd": 289298186,
+        "change24hPct": -4.45507,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "whitebit",
         "symbol": "wbt",
         "name": "WhiteBIT Coin",
         "rank": 16,
-        "priceUsd": 50.5,
-        "marketCapUsd": 5980777765,
-        "volume24hUsd": 141063897,
-        "change24hPct": 0.10927,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 49.99,
+        "marketCapUsd": 5920926066,
+        "volume24hUsd": 86676266,
+        "change24hPct": -4.12676,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
         "rank": 17,
-        "priceUsd": 7.47,
-        "marketCapUsd": 5811692748,
-        "volume24hUsd": 209693643,
-        "change24hPct": -0.69654,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 7.36,
+        "marketCapUsd": 5729647737,
+        "volume24hUsd": 178108302,
+        "change24hPct": -5.79842,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "ethena-usde",
         "symbol": "usde",
         "name": "Ethena USDe",
         "rank": 18,
-        "priceUsd": 0.998977,
-        "marketCapUsd": 5072938325,
-        "volume24hUsd": 14715003,
-        "change24hPct": -0.0453,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 0.999088,
+        "marketCapUsd": 5073502394,
+        "volume24hUsd": 18076007,
+        "change24hPct": -0.05501,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "cardano",
         "symbol": "ada",
         "name": "Cardano",
         "rank": 19,
-        "priceUsd": 0.125383,
-        "marketCapUsd": 4717851724,
-        "volume24hUsd": 423312672,
-        "change24hPct": 0.42461,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "priceUsd": 0.12345,
+        "marketCapUsd": 4645123148,
+        "volume24hUsd": 340415437,
+        "change24hPct": -4.53558,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       },
       {
         "id": "dai",
@@ -247,10 +247,10 @@
         "name": "Dai",
         "rank": 20,
         "priceUsd": 1,
-        "marketCapUsd": 4274085163,
-        "volume24hUsd": 193307372,
-        "change24hPct": -0.01145,
-        "observedAt": "2026-12-31T22:57:39.000Z"
+        "marketCapUsd": 4271791348,
+        "volume24hUsd": 157082942,
+        "change24hPct": -0.01474,
+        "observedAt": "2027-01-01T04:44:48.000Z"
       }
     ]
   },

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "dateDhaka": "2027-01-02",
+  "mode": "draft-only-human-review-required",
+  "disclaimer": "These are editorial starters, not verified facts or approved posts. Never publish without opening the original sources, checking all claims and adding original analysis.",
+  "drafts": [
+    {
+      "id": "market-bitcoin",
+      "type": "market_snapshot",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h"
+      ],
+      "sourceNotes": "CoinGecko public API snapshot only. Recheck the live price, percentage change, timestamp and methodology before publication.",
+      "capturedAt": "2027-01-01T23:03:08.530Z",
+      "text": "Market check: BTC was recorded at $47502 with a 24-hour change of -4.06824% (down) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2027-01-01T23:01:52.000Z\n\n#Crypto #MarketUpdate"
+    },
+    {
+      "id": "news-1-aHR0cHM6Ly93",
+      "type": "news_editorial_starter",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
+      ],
+      "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
+      "capturedAt": "2027-01-01T23:03:08.530Z",
+      "text": "A crypto story to examine: If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
+    },
+    {
+      "id": "news-2-aHR0cHM6Ly93",
+      "type": "news_editorial_starter",
+      "status": "needs_human_review",
+      "verified": false,
+      "publishable": false,
+      "sources": [
+        "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027"
+      ],
+      "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
+      "capturedAt": "2027-01-01T23:03:08.530Z",
+      "text": "A crypto story to examine: 10 outrageous forecasts for 2027\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027"
+    }
+  ]
+}

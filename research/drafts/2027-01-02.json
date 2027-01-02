@@ -14,8 +14,8 @@
         "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=20&page=1&sparkline=false&price_change_percentage=24h"
       ],
       "sourceNotes": "CoinGecko public API snapshot only. Recheck the live price, percentage change, timestamp and methodology before publication.",
-      "capturedAt": "2027-01-02T04:14:17.386Z",
-      "text": "Market check: BTC was recorded at $47131 with a 24-hour change of -4.16536% (down) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2027-01-02T04:12:53.000Z\n\n#Crypto #MarketUpdate"
+      "capturedAt": "2027-01-02T12:51:03.121Z",
+      "text": "Market check: BTC was recorded at $46991 with a 24-hour change of -4.61503% (down) in the CoinGecko snapshot.\n\nThis is a time-specific data point, not a prediction or trading signal. Before posting, confirm the figures against a fresh source and add your own explanation of what may be driving the move.\n\nSnapshot timestamp: 2027-01-02T12:48:58.000Z\n\n#Crypto #MarketUpdate"
     },
     {
       "id": "news-1-aHR0cHM6Ly93",
@@ -27,7 +27,7 @@
         "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
       ],
       "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
-      "capturedAt": "2027-01-02T04:14:17.386Z",
+      "capturedAt": "2027-01-02T12:51:03.121Z",
       "text": "A crypto story to examine: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
     },
     {
@@ -40,7 +40,7 @@
         "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
       ],
       "sourceNotes": "RSS headline and snippet are discovery leads only. Open the original article and independently verify every material claim, date, figure and context.",
-      "capturedAt": "2027-01-02T04:14:17.386Z",
+      "capturedAt": "2027-01-02T12:51:03.121Z",
       "text": "A crypto story to examine: If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces\n\nBefore drawing a conclusion, check the original report, identify the primary source behind its key claim, and compare it with independent reporting.\n\nMy analysis: [Add your own original, evidence-based takeaway after verification.]\n\nWhat I’m watching next: [Add a specific, verifiable follow-up.]\n\nSource: https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
     }
   ]

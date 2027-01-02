@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dateDhaka": "2027-01-02",
-  "capturedAt": "2027-01-01T23:03:08.530Z",
+  "capturedAt": "2027-01-02T04:14:17.386Z",
   "mode": "research-only-no-ai-no-publishing",
   "disclaimer": "Collected headlines and market snapshots are leads for human review, not verified facts or publish-ready copy. Open every source and independently verify material claims before drafting or publishing.",
   "feeds": [
@@ -37,77 +37,77 @@
         "symbol": "btc",
         "name": "Bitcoin",
         "rank": 1,
-        "priceUsd": 47502,
-        "marketCapUsd": 955952385655,
-        "volume24hUsd": 18174876194,
-        "change24hPct": -4.06824,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 47131,
+        "marketCapUsd": 948491141322,
+        "volume24hUsd": 19334574588,
+        "change24hPct": -4.16536,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "ethereum",
         "symbol": "eth",
         "name": "Ethereum",
         "rank": 2,
-        "priceUsd": 1560.64,
-        "marketCapUsd": 190953173098,
-        "volume24hUsd": 6152618914,
-        "change24hPct": -2.73225,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 1539.45,
+        "marketCapUsd": 188364467286,
+        "volume24hUsd": 7042589122,
+        "change24hPct": -3.2082,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "tether",
         "symbol": "usdt",
         "name": "Tether",
         "rank": 3,
-        "priceUsd": 0.999283,
-        "marketCapUsd": 169152591502,
-        "volume24hUsd": 26064665196,
-        "change24hPct": 0.03336,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 0.999221,
+        "marketCapUsd": 169122047197,
+        "volume24hUsd": 29077092664,
+        "change24hPct": 0.01869,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "usd-coin",
         "symbol": "usdc",
         "name": "USDC",
         "rank": 4,
-        "priceUsd": 0.999788,
-        "marketCapUsd": 68787526806,
-        "volume24hUsd": 7215932231,
-        "change24hPct": 0.0169,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 0.999732,
+        "marketCapUsd": 68763493301,
+        "volume24hUsd": 7720391245,
+        "change24hPct": 0.00108,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "binancecoin",
         "symbol": "bnb",
         "name": "BNB",
         "rank": 5,
-        "priceUsd": 450.58,
-        "marketCapUsd": 59254161470,
-        "volume24hUsd": 439339797,
-        "change24hPct": -2.82458,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 447.55,
+        "marketCapUsd": 58855602930,
+        "volume24hUsd": 435372318,
+        "change24hPct": -3.68552,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "ripple",
         "symbol": "xrp",
         "name": "XRP",
         "rank": 6,
-        "priceUsd": 0.729613,
-        "marketCapUsd": 46510373920,
-        "volume24hUsd": 752549635,
-        "change24hPct": -1.58599,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 0.72271,
+        "marketCapUsd": 46070307924,
+        "volume24hUsd": 901290463,
+        "change24hPct": -2.37185,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "solana",
         "symbol": "sol",
         "name": "Solana",
         "rank": 7,
-        "priceUsd": 58.88,
-        "marketCapUsd": 35150819738,
-        "volume24hUsd": 1559284721,
-        "change24hPct": -1.94769,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 57.88,
+        "marketCapUsd": 34552101469,
+        "volume24hUsd": 1851993638,
+        "change24hPct": -3.40164,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "figure-heloc",
@@ -115,54 +115,54 @@
         "name": "Figure Heloc",
         "rank": 8,
         "priceUsd": 1.068,
-        "marketCapUsd": 30941949757,
-        "volume24hUsd": 2166106,
-        "change24hPct": 3.87837,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "marketCapUsd": 30943708747,
+        "volume24hUsd": 2166229,
+        "change24hPct": 2.7362,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "tron",
         "symbol": "trx",
         "name": "TRON",
         "rank": 9,
-        "priceUsd": 0.285511,
-        "marketCapUsd": 27155046192,
-        "volume24hUsd": 261735310,
-        "change24hPct": -0.19962,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 0.283804,
+        "marketCapUsd": 26992672305,
+        "volume24hUsd": 281376085,
+        "change24hPct": -0.78693,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "zcash",
         "symbol": "zec",
         "name": "Zcash",
         "rank": 10,
-        "priceUsd": 997.61,
-        "marketCapUsd": 17059911213,
-        "volume24hUsd": 640413140,
-        "change24hPct": -1.87702,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 953.05,
+        "marketCapUsd": 16297940264,
+        "volume24hUsd": 673654883,
+        "change24hPct": -5.4538,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "hyperliquid",
         "symbol": "hype",
         "name": "Hyperliquid",
         "rank": 11,
-        "priceUsd": 71.16,
-        "marketCapUsd": 16697272312,
-        "volume24hUsd": 541309960,
-        "change24hPct": 1.39997,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 68.7,
+        "marketCapUsd": 16114606892,
+        "volume24hUsd": 661090211,
+        "change24hPct": -2.06826,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "leo-token",
         "symbol": "leo",
         "name": "LEO Token",
         "rank": 12,
-        "priceUsd": 9.07,
-        "marketCapUsd": 8345331125,
-        "volume24hUsd": 814398,
-        "change24hPct": -0.24788,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 8.98,
+        "marketCapUsd": 8262078879,
+        "volume24hUsd": 948681,
+        "change24hPct": -0.96552,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "usds",
@@ -170,76 +170,76 @@
         "name": "USDS",
         "rank": 13,
         "priceUsd": 1,
-        "marketCapUsd": 8106042689,
-        "volume24hUsd": 141146643,
-        "change24hPct": 0.00352,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "marketCapUsd": 8111336583,
+        "volume24hUsd": 124736977,
+        "change24hPct": 0.01527,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "monero",
         "symbol": "xmr",
         "name": "Monero",
         "rank": 14,
-        "priceUsd": 393.12,
-        "marketCapUsd": 7411064084,
-        "volume24hUsd": 34026189,
-        "change24hPct": -1.10815,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 385.09,
+        "marketCapUsd": 7259588251,
+        "volume24hUsd": 36301237,
+        "change24hPct": -3.42073,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "dogecoin",
         "symbol": "doge",
         "name": "Dogecoin",
         "rank": 15,
-        "priceUsd": 0.04370097,
-        "marketCapUsd": 6869992495,
-        "volume24hUsd": 293567005,
-        "change24hPct": -5.69075,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 0.04376165,
+        "marketCapUsd": 6879532078,
+        "volume24hUsd": 363090567,
+        "change24hPct": -4.96502,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "whitebit",
         "symbol": "wbt",
         "name": "WhiteBIT Coin",
         "rank": 16,
-        "priceUsd": 48.47,
-        "marketCapUsd": 5741084993,
-        "volume24hUsd": 46538496,
-        "change24hPct": -3.88502,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 48.13,
+        "marketCapUsd": 5700377541,
+        "volume24hUsd": 77960261,
+        "change24hPct": -3.84989,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "chainlink",
         "symbol": "link",
         "name": "Chainlink",
         "rank": 17,
-        "priceUsd": 7.23,
-        "marketCapUsd": 5624102839,
-        "volume24hUsd": 166672886,
-        "change24hPct": -3.07049,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 7.14,
+        "marketCapUsd": 5557534291,
+        "volume24hUsd": 182976267,
+        "change24hPct": -3.20818,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "ethena-usde",
         "symbol": "usde",
         "name": "Ethena USDe",
         "rank": 18,
-        "priceUsd": 0.999566,
-        "marketCapUsd": 5075930141,
-        "volume24hUsd": 15571590,
-        "change24hPct": 0.06455,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 0.999374,
+        "marketCapUsd": 5074956247,
+        "volume24hUsd": 10926493,
+        "change24hPct": 0.02825,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "cardano",
         "symbol": "ada",
         "name": "Cardano",
         "rank": 19,
-        "priceUsd": 0.122862,
-        "marketCapUsd": 4622978284,
-        "volume24hUsd": 294161714,
-        "change24hPct": -1.74522,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "priceUsd": 0.120694,
+        "marketCapUsd": 4541406861,
+        "volume24hUsd": 306484053,
+        "change24hPct": -2.57339,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       },
       {
         "id": "dai",
@@ -247,14 +247,21 @@
         "name": "Dai",
         "rank": 20,
         "priceUsd": 1,
-        "marketCapUsd": 4286906442,
-        "volume24hUsd": 94327258,
-        "change24hPct": 0.0107,
-        "observedAt": "2027-01-01T23:01:52.000Z"
+        "marketCapUsd": 4285231027,
+        "volume24hUsd": 100178417,
+        "change24hPct": 0.00928,
+        "observedAt": "2027-01-02T04:12:53.000Z"
       }
     ]
   },
   "articles": [
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "publishedAt": "Sat, 02 Jan 2027 02:25:08 +0000",
+      "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote President Trump on Friday evening."
+    },
     {
       "source": "CoinDesk",
       "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
@@ -352,13 +359,6 @@
       "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
       "publishedAt": "Wed, 30 Dec 2026 11:55:26 +0000",
       "summary": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details."
-    },
-    {
-      "source": "CoinDesk",
-      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-      "publishedAt": "Wed, 30 Dec 2026 10:15:47 +0000",
-      "summary": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market."
     },
     {
       "source": "Cointelegraph",
@@ -467,6 +467,13 @@
     },
     {
       "source": "Bitcoin Magazine",
+      "title": "Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-47000-iran",
+      "publishedAt": "Sat, 02 Jan 2027 01:56:51 +0000",
+      "summary": "Bitcoin Magazine Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran The bitcoin price fell below $47,000 on New Year’s Day after the U.S. and Israel launched new strikes on Iran and Tehran fired missiles toward Israel. This post Bitcoin Price Falls to $47,000 After U.S. and Israel Strike Iran first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
+    },
+    {
+      "source": "Bitcoin Magazine",
       "title": "Bitcoin Price Roars Toward $50,000 in Sudden Late-Day Rally",
       "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000",
       "publishedAt": "Wed, 30 Dec 2026 22:36:25 +0000",
@@ -527,13 +534,6 @@
       "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase",
       "publishedAt": "Tue, 29 Dec 2026 19:43:55 +0000",
       "summary": "Bitcoin Magazine Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks Judge Lorna G. Schofield gave the Commodity Futures Trading Commission seven days to comply, suspending approvals for contracts with daily trading volume above $1 billion. This post Judge Halts Single-Stock Perpetuals at Coinbase (COIN), Kalshi and Bitnomial, Citing Investor Risks first appeared on Bitcoin Magazine and is written by Micah Zimmerman ."
-    },
-    {
-      "source": "Bitcoin Magazine",
-      "title": "How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk",
-      "url": "https://bitcoinmagazine.com/business/how-bitcoin-backed-loans-and-sba-loans",
-      "publishedAt": "Tue, 29 Dec 2026 14:30:00 +0000",
-      "summary": "Bitcoin Magazine How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk SALT Lending compares bitcoin-backed loans with SBA loans on funding speed, credit checks, rates, terms and risk, noting that each option carries trade-offs. This post How Bitcoin-Backed Loans and SBA Loans Offer Small Businesses Different Trade-Offs on Speed, Terms and Risk first appeared on Bitcoin Magazine and is written by Bitcoin Magazine ."
     }
   ]
 }
